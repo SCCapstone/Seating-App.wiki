@@ -1,0 +1,1 @@
+9/2/18 - I watched refresher videos on HTML and CSS since I haven't used either in a significant amount of time.
