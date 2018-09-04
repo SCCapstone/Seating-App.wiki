@@ -1,1 +1,1 @@
-Running Locally
+[Live View](https://github.com/SCCapstone/Seating-App/wiki)
