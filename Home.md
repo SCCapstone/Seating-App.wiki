@@ -1,8 +1,8 @@
 ## Table of Contents
-- [Live View](#live view)
-- [Frameworks](#frameworks)
+- [Live View](#liveview)
+- [Frameworks](##frameworks)
 - [Running App Locally](#runningapplocally)
-- [Live View](#live view) <br />
+- [File Structure](##filestructure) <br />
 
 ## Live View
 http://ec2-34-229-41-198.compute-1.amazonaws.com
