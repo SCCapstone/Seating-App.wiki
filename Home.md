@@ -4,7 +4,7 @@
 - [Running App Locally](#running-app-locally)
 - [File Structure](#file-structure) <br />
 
-## <a class="anchor" href="#live-view"> Live View </a>
+## <a class="anchor" href="#live-view"></a> Live View
 http://ec2-34-229-41-198.compute-1.amazonaws.com
 >Last Updated: September 1, 2018
 
