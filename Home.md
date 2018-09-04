@@ -4,11 +4,11 @@
 - [Running App Locally](#running-app-locally)
 - [File Structure](#file-structure) <br />
 
-## <a class="anchor" href="#live-view"></a> Live View
+## Live View <a id="live-view"></a>
 http://ec2-34-229-41-198.compute-1.amazonaws.com
 >Last Updated: September 1, 2018
 
-## Frameworks
+## Frameworks <a id="frameworks"></a>
 - Angular v6.1.5
 
 Documentation: https://angular.io/guide/architecture <br />
@@ -19,7 +19,7 @@ Angular "Cheat Sheet": https://angular.io/guide/cheatsheet <br />
 
 Documentation: https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
-## Running App Locally
+## Running App Locally <a id="running-app-locally"></a>
 <h4>Prerequisites:</h4>
 
 - Make sure to have NPM installed. <br />
