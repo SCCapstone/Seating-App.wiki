@@ -1,14 +1,19 @@
 ## Table of Contents
-- [Live View](#live-view)
-- [Frameworks](#frameworks)
-- [Running App Locally](#running-app-locally)
+- [Live View](#live-view) <br />
+
+- [Frameworks](#frameworks) <br />
+
+- [Running App Locally](#running-app-locally) <br />
+
 - [File Structure](#file-structure) <br />
 
-## Live View <a id="live-view"></a>
+<a id="live-view"></a>
+## Live View
 http://ec2-34-229-41-198.compute-1.amazonaws.com
 >Last Updated: September 1, 2018
 
-## Frameworks <a id="frameworks"></a>
+<a id="frameworks"></a>
+## Frameworks
 - Angular v6.1.5
 
 Documentation: https://angular.io/guide/architecture <br />
@@ -19,7 +24,8 @@ Angular "Cheat Sheet": https://angular.io/guide/cheatsheet <br />
 
 Documentation: https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
-## Running App Locally <a id="running-app-locally"></a>
+<a id="running-app-locally"></a>
+## Running App Locally
 <h4>Prerequisites:</h4>
 
 - Make sure to have NPM installed. <br />
@@ -57,6 +63,7 @@ Documentation: https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
 4.  Once your done editing your files, and checks are made, commit and push to GitHub. <br />
 
+<a id="file-structure"></a>
 ## File Structure
 
 Before `npm install` is ran, this will be what your source looks like.
