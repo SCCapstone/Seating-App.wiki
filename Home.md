@@ -1,10 +1,10 @@
 ## Table of Contents
-- [Live View](##live-view)
-- [Frameworks](##frameworks)
-- [Running App Locally](##running-app-locally)
-- [File Structure](##file-structure) <br />
+- [Live View](#live-view)
+- [Frameworks](#frameworks)
+- [Running App Locally](#running-app-locally)
+- [File Structure](#file-structure) <br />
 
-## Live View
+## <a class="anchor" href="#live-view"> Live View </a>
 http://ec2-34-229-41-198.compute-1.amazonaws.com
 >Last Updated: September 1, 2018
 
