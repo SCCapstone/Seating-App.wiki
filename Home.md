@@ -97,8 +97,7 @@ Most important folder because it contains our entire app.
 
 Eddie's example src folder:
 
-![File](<iframe src="https://drive.google.com/file/d/1bX8Dnip_zbMwnv1Mr-Xrwl-BUcJJxK91/preview" width="640" height="480"></iframe>)
-<iframe src="https://drive.google.com/file/d/1bX8Dnip_zbMwnv1Mr-Xrwl-BUcJJxK91/preview" width="640" height="480"></iframe>
+![File Structure](https://drive.google.com/file/d/1bX8Dnip_zbMwnv1Mr-Xrwl-BUcJJxK91)
 
 ## Creating New Components
 
