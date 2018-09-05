@@ -139,6 +139,36 @@ A path with the value `' '` can be defined as the default path, or the first com
 
 >For the simplicity of this example, our login component is set to the default.  Eventually the `dashboard` should be set to the default with guards to check if user is still logged in.  And if that guard does not pass, then the routerLink will be directed to the `login` component.
 
+The `Register Component` is called by the login component.  So when the "Register" button is clicked, the routerLink will load the `Register Component` as we see below:
+
+```
+<button routerLink="register" class="shadow control-btn ml-4">Register</button>
+```
+
+Lastly, for this simplistic example of component control, we want to load our `Dashboard Component`.  This will be loaded when a user logs in.  So when you click login the `register` routerLink is called.
+
+>Again, a guard should be added when the Login button is clicked, to verify if a user exsists and if the correct information has been entered.
+
+Inside the `dashboard.component.html` we see the following:
+
+```
+<app-nav></app-nav>
+<app-main></app-main>
+```
+This is calling a child component to be loaded into a parent component.  *Each component should be at max 400 lines of code for ideal load times according to Anuglar.
+
+>Where in the world did you get `app-nav` and `app-main` from!?  This is defined in each components .ts files, below is a snippit of that code:
+
+```
+@Component({
+  selector: 'app-main',
+  templateUrl: './main.component.html',
+  styleUrls: ['./main.component.scss']
+})
+```
+
+`dashboard.component.html` currently does not contain code aside from the calls to each component.  HTML code isnt needed here, as we will just be loading the components, each with it's individual .html, .scss, and .ts.
+
 <br />
 
 ## Creating New Components
