@@ -8,7 +8,6 @@
 - [File Structure](#file-structure) <br />
 
 <br />
-<br />
 
 <a id="live-view"></a>
 ## Live View
@@ -70,7 +69,6 @@ Documentation: https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
 4.  Once your done editing your files, and checks are made, commit and push to GitHub. <br />
 
-<br />
 <br />
 
 <a id="file-structure"></a>
