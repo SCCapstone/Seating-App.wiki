@@ -119,13 +119,13 @@ Eddie's example src folder:
 <a id="component-control"></a>
 ## Understand Component Control
 
-<h4>In the example in the picture below: </h4>
+In the example in the picture below:
 
 [[/img/filesystem.PNG|File System]]
 
-<h4>When opening the this app locally, we will see that only the login component shows.</h4>
+When opening the this app locally, we will see that only the login component shows.
 
-<h4>The reason for this can be explained in the `app-routing.module.ts`</h4>
+The reason for this can be explained in the `app-routing.module.ts`.
 
 ```
 const routes: Routes = [
