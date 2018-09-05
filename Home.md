@@ -7,10 +7,15 @@
 
 - [File Structure](#file-structure) <br />
 
+<br />
+<br />
+
 <a id="live-view"></a>
 ## Live View
 http://ec2-34-229-41-198.compute-1.amazonaws.com
 >Last Updated: September 4, 2018
+
+<br />
 
 <a id="frameworks"></a>
 ## Frameworks
@@ -23,6 +28,8 @@ Angular "Cheat Sheet": https://angular.io/guide/cheatsheet <br />
 - Boostrap v4.1.3 CDN
 
 Documentation: https://getbootstrap.com/docs/4.1/getting-started/introduction/
+
+<br />
 
 <a id="running-app-locally"></a>
 ## Running App Locally
@@ -62,6 +69,9 @@ Documentation: https://getbootstrap.com/docs/4.1/getting-started/introduction/
 >To Exit the process, press `Ctrl + C` then type Y and Enter on Windows CMD (`Ctrl + C` will work with most other CMD's). <br />
 
 4.  Once your done editing your files, and checks are made, commit and push to GitHub. <br />
+
+<br />
+<br />
 
 <a id="file-structure"></a>
 ## File Structure
