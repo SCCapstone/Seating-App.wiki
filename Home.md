@@ -135,6 +135,8 @@ const routes: Routes = [
 ];
 ```
 
+A path with the value `' '` can be defined at the default path, or the first component to load.  For the simplicity of this example, our login component is set to the default.  Eventually the `dashboard` should be set to the default with guards to check if user is still logged in.  And if that guard does not pass, then the routerLink will be directed to the `login` component.
+
 <br />
 
 ## Creating New Components
