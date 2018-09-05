@@ -126,13 +126,11 @@ Eddie's example src folder:
 <h4>When opening the this app locally, we will see that only the login component shows.</h4>
 
 <h4>The reason for this can be explained in the `app-routing.module.ts`</h4>
-<code>
-const routes: Routes = [ <br>
-::{ path: '', component: LoginComponent },<br>
-::{ path: 'register', component: RegisterComponent },<br>
-::{ path: 'dashboard', component: DashboardComponent }<br>
-];
-</code>
+<code>const routes: Routes = [</code>
+::<code>{ path: '', component: LoginComponent },</code>
+::<code>{ path: 'register', component: RegisterComponent },</code>
+::<code>{ path: 'dashboard', component: DashboardComponent }</code>
+<code>];</code>
 
 <br />
 
