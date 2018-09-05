@@ -3,11 +3,11 @@
 
 - [Frameworks](#frameworks) <br />
 
-- [Running App Locally](#running-app-locally) <br />
+1. [Running App Locally](#running-app-locally) <br />
 
-- [File Structure](#file-structure) <br />
+2. [File Structure](#file-structure) <br />
 
-- [Understanding Component Control](#component-control) <br />
+3. [Understanding Component Control](#component-control) <br />
 
 <br />
 
