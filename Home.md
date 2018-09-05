@@ -89,16 +89,22 @@ Used by Angular for core struture.
 
 <h3>/node_modules</h3>
 
-Contains all core files / components / frameworks we are currently using to produce this web app.  This contains folders like Angulars core and MySQL core, along with a bunch of utilities.  This folder should not be changed unless new dependencies are added.  If new dependencies are added, all group mates should be notified to update.
+Contains all core files used by our Dependencies.  Dependencies are defined in the .json file.
 
 <h3>/src</h3>
 
-Most important folder because it contains our app.
+Most important folder because it contains our entire app.
+
+Eddie's example src folder:
 
 ```
 /src
   /app
-    /login                  (Login Component folder)
+    /dashboard
+      /nav
+        nav-component.html
+      /main
+    /login                  <a style="color:red">(Login Component folder)</a>
     /example*               (Example component folder)
     app-routing.module.ts   (Routing component)
     app.component.html      (Main App html)
