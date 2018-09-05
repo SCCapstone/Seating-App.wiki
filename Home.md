@@ -84,19 +84,15 @@ After `npm install` is ran, our dependencies will be installed into a folder cal
 ```
 
 <h3>/e2e</h3>
-
-Used by Angular for core struture.
+>Used by Angular for core struture.
 
 <h3>/node_modules</h3>
-
-Contains all core files used by our Dependencies.  Dependencies are defined in the .json file.
+>Contains all core files used by our Dependencies.  Dependencies are defined in the .json file.
 
 <h3>/src</h3>
-
-Most important folder because it contains our entire app.
+>Most important folder because it contains our entire app.
 
 Eddie's example src folder:
-
 ![File Structure](https://www.dropbox.com/s/nycl0dehqkuvszi/filesystem.PNG?dl=0)
 
 ## Creating New Components
