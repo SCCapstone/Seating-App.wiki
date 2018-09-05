@@ -96,7 +96,8 @@ Contains all core files used by our Dependencies.  Dependencies are defined in t
 Most important folder because it contains our entire app.
 
 Eddie's example src folder:
-![](https://drive.google.com/file/d/1bX8Dnip_zbMwnv1Mr-Xrwl-BUcJJxK91/view?usp=sharing)
+
+![File Structure](https://drive.google.com/file/d/1bX8Dnip_zbMwnv1Mr-Xrwl-BUcJJxK91/view?usp=sharing)
 
 ## Creating New Components
 
