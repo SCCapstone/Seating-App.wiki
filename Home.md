@@ -96,28 +96,7 @@ Contains all core files used by our Dependencies.  Dependencies are defined in t
 Most important folder because it contains our entire app.
 
 Eddie's example src folder:
-
-```
-/src
-  /app
-    /dashboard
-      /nav
-        nav-component.html
-      /main
-    /login                  <a style="color:red">(Login Component folder)</a>
-    /example*               (Example component folder)
-    app-routing.module.ts   (Routing component)
-    app.component.html      (Main App html)
-    app.component.scss      (Main App scss)
-    app.component.spec.ts
-    app.component.ts
-    app.module.ts
-  /assets
-  /enviroments
-  index.html
-  styles.scss
-  ...
-```
+![](https://drive.google.com/file/d/1bX8Dnip_zbMwnv1Mr-Xrwl-BUcJJxK91/view?usp=sharing)
 
 ## Creating New Components
 
