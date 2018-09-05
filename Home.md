@@ -11,6 +11,7 @@
 
 <br />
 
+----
 <a id="live-view"></a>
 ## Live View
 http://ec2-34-229-41-198.compute-1.amazonaws.com
@@ -18,6 +19,7 @@ http://ec2-34-229-41-198.compute-1.amazonaws.com
 
 <br />
 
+----
 <a id="frameworks"></a>
 ## Frameworks
 - Angular v6.1.5
@@ -32,6 +34,7 @@ Documentation: https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
 <br />
 
+----
 <a id="running-app-locally"></a>
 ## Running App Locally
 <h4>Prerequisites:</h4>
@@ -73,6 +76,7 @@ Documentation: https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
 <br />
 
+----
 <a id="file-structure"></a>
 ## File Structure
 
@@ -111,14 +115,17 @@ Eddie's example src folder:
 
 <br />
 
+----
 <a id="component-control"></a>
 ## Understand Component Control
 
-<h4>In the example shown in the picture below: </h4>
+<h4>In the example in the picture below: </h4>
 
 [[/img/filesystem.PNG|File System]]
 
-<p>When opening the this app locally, we will see that only the login component shows.</p>
+<h4>When opening the this app locally, we will see that only the login component shows.</h4>
+
+<h4> </h4>
 
 <br />
 
