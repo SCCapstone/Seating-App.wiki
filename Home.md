@@ -7,6 +7,8 @@
 
 - [File Structure](#file-structure) <br />
 
+- [Understanding Component Control](#component-control) <br />
+
 <br />
 
 <a id="live-view"></a>
@@ -106,6 +108,19 @@ After `npm install` is ran, our dependencies will be installed into a folder cal
 Eddie's example src folder:
 
 [[/img/filesystem.PNG|File System]]
+
+<br />
+
+<a id="component-control"></a>
+## Understand Component Control
+
+<h4>In the example shown in the picture below: </h4>
+
+[[/img/filesystem.PNG|File System]]
+
+<p>When opening the this app locally, we will see that only the login component shows.</p>
+
+<br />
 
 ## Creating New Components
 
