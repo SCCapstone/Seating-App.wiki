@@ -93,7 +93,12 @@ After `npm install` is ran, our dependencies will be installed into a folder cal
 >Most important folder because it contains our entire app.
 
 Eddie's example src folder:
+<<<<<<< HEAD
 ![File Structure](https://www.dropbox.com/s/nycl0dehqkuvszi/filesystem.PNG?dl=0)
+=======
+
+[[/img/filesystem.PNG|ALT TEXT]]
+>>>>>>> f2714a8063e18bfbc579c1c656159104cfbecccb
 
 ## Creating New Components
 
