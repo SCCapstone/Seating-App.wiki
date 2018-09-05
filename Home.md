@@ -97,7 +97,7 @@ Most important folder because it contains our entire app.
 
 Eddie's example src folder:
 
-![File Structure](https://www.dropbox.com/s/nycl0dehqkuvszi/filesystem.PNG?dl=0)
+[[/img/filesystem.PNG|ALT TEXT]]
 
 ## Creating New Components
 
