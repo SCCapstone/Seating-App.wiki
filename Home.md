@@ -127,10 +127,10 @@ Eddie's example src folder:
 
 <h4>The reason for this can be explained in the `app-routing.module.ts`</h4>
 <code>
-const routes: Routes = [
-  { path: '', component: LoginComponent },
-  { path: 'register', component: RegisterComponent },
-  { path: 'dashboard', component: DashboardComponent }
+const routes: Routes = [ <br>
+::{ path: '', component: LoginComponent },<br>
+::{ path: 'register', component: RegisterComponent },<br>
+::{ path: 'dashboard', component: DashboardComponent }<br>
 ];
 </code>
 
