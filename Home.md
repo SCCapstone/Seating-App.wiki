@@ -145,7 +145,7 @@ The `Register Component` is called by the login component.  So when the "Registe
 <button routerLink="register" class="shadow control-btn ml-4">Register</button>
 ```
 
-Lastly, for this simplistic example of component control, we want to load our `Dashboard Component`.  This will be loaded when a user logs in.  So when you click login the `register` routerLink is called.
+Lastly, for this simplistic example of component control, we want to load our `Dashboard Component`.  This will be loaded when a user logs in.  So when you click login the `dashboard` routerLink is called.
 
 >Again, a guard should be added when the Login button is clicked, to verify if a user exsists and if the correct information has been entered.
 
