@@ -1,3 +1,9 @@
+## September 10, 2018
+
+Stopped writing everything in our read me, and moved it to our wiki.  Continued to update and add categories to help my team mates get a running start with Angular.. or at least show them my perspective of the file system and component control.
+
+Watched more Angular JS tutorials, and continued to work on some other smaller projects in Angular.
+
 ## September 2, 2018
 
 Got a base structure downloaded and ready to go.  Currently just a core angular v6.1.6 with bootstrap CDN loaded on top.  Also got a public instance through AWS (Amazon Web Services) so that we can push our code live to see it, and eventually launch an RDS to pull and push data.  Spent time watching Angular tutorials.
