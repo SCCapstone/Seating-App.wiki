@@ -1,0 +1,1 @@
+This week I met with the team and we discussed the outlook of the project as well as going over everything on the milestones 1 and 2 pages. Beyond that I did not do any work for the project this week. 
