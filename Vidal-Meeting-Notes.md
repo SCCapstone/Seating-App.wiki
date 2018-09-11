@@ -1,3 +1,7 @@
+### Sep 11, 2018
+
+USC closed so we [discussed online](https://github.com/orgs/SCCapstone/teams/seating-app/discussions/2).
+
 # Members
 
 - Justin Gallman [@kingluvely](https://github.com/kingluvely)
