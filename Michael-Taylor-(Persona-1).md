@@ -1,3 +1,5 @@
+![Michael Taylor](https://user-images.githubusercontent.com/42554724/45598534-9549fb80-b9ab-11e8-8bbe-5a60469f9edb.jpg)
+
 Michael is the operator of a local popular casual dining restaurant. He has been running his restaurant for close to 30 years, and despite being nearly 65 years old, he swears he will never retire. Michael is is married with three adult children, one of which works at the restaurant with him.
 
 Michael has never been very good with technology. Although he has a smartphone, he rarely uses it for anything other than checking email. He has a PC at home, but he doesn't use it very much.
