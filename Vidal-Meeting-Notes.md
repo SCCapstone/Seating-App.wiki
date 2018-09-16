@@ -2,6 +2,13 @@
 
 USC closed so we [discussed online](https://github.com/orgs/SCCapstone/teams/seating-app/discussions/2).
 
+Everyone needs to get started on [Creating an app on meteor+angular](https://www.meteor.com/tutorials/angular/creating-an-app).
+
+For next meeting:
+- everyone start learning your platform
+- work on Milestones, as usual
+
+
 # Members
 
 - Justin Gallman [@kingluvely](https://github.com/kingluvely)
