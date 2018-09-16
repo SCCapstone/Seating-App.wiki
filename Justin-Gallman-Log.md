@@ -1,5 +1,5 @@
 **September 16, 2018**
-Wrote Persona 2 and finished project description page. 
+Wrote Personas 2 and 3, started working on Angular and Meteor tutorials, and finished project description page. 
 
 **September 9, 2018**
 Looked through Angular pages and Read Me
