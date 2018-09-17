@@ -1,3 +1,7 @@
+## September 16, 2018
+
+Spent time learning about the different mechanics of back-end web development frameworks.  Decided that it might be best for us to use Node.js with Express.js and Mongoose to handle our CRUD operations while using the Angular framework.  Also took some time to build visual representations of what I think the site could look like.
+
 ## September 10, 2018
 
 Stopped writing everything in our read me, and moved it to our wiki.  Continued to update and add categories to help my team mates get a running start with Angular.. or at least show them my perspective of the file system and component control.
