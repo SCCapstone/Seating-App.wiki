@@ -2,3 +2,5 @@
 
 9/9/2018 - Met with team on Wednesday night to discuss ideas. Watched lecture videos. 
 
+9/16/2018 - Had first meeting with Dr. Vidal over email. Watched lecture videos and studied Angular development.
+
