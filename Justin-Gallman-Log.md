@@ -1,3 +1,6 @@
+**September 20, 2018**
+Worked on rough sketches of pages for app
+
 **September 19, 2018**
 Did Angular 6 beginners tutorial.
 
