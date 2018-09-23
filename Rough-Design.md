@@ -19,7 +19,7 @@ This is where the "owner" is redirected after logging in or registering.  The ma
 [[/img/IMG_R.jpg|Reservations View of Dashboard]]
 
 ## Hosting View of Dashboard
-The Hosting View is for owners to create, delete, or edit Host sub-users.  A sub-user will then be able to login from the same screen as the owner, but will have access limited access to their view.  Their view would mainly consist of our Reservations component, where they can add, delete, edit, and manage reservations with a live view floor plan.  The host will only have access to the Reservations of the restaurant the owner gave them access too.
+The Hosting View is for owners to create, delete, or edit Host sub-users.  A sub-user will then be able to login from the same screen as the owner, but will have limited access to their view.  Their view would mainly consist of our Reservations component, where they can add, delete, edit, and manage reservations with a live view floor plan.  The host will only have access to the Reservations of the restaurant the owner gave them access too.
 
 [[/img/IMG_0974.jpg|Hosting View of Dashboard]]
 
