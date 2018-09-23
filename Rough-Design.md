@@ -16,6 +16,8 @@ This is where the "owner" is redirected after logging in or registering.  The ma
 
 ## Reservations View of Dashboard
 
+[[/img/IMG_R.jpg|Reservations View of Dashboard]]
+
 ## Hosting View of Dashboard
 
 [[/img/IMG_0974.jpg|Hosting View of Dashboard]]
