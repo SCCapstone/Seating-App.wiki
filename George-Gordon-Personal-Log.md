@@ -1,5 +1,9 @@
 ## September 16, 2018
 
+Talked with team mates about different components and aspects we wanted to incorporate into our application.  Drew rough designs for the landing page, dashboard view, and hosting view of the dashboard.
+
+## September 16, 2018
+
 Spent time learning about the different mechanics of back-end web development frameworks.  Decided that it might be best for us to use Node.js with Express.js and Mongoose to handle our CRUD operations while using the Angular framework.  Also took some time to build visual representations of what I think the site could look like.
 
 ## September 10, 2018
