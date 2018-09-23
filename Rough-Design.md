@@ -4,7 +4,7 @@ When a user enters our URL, they would be dropped here.  Our logo would be on to
 [[/img/IMG_0970.jpg|Landing Page]]
 
 ## Dashboard View
-This is where a user is redirected after logging in or registering.  The main components are the side navigation bar and the main viewing component.  The viewing component could contain user specific "widgets" that allow them buttons and views to specific information they would like to see right away.
+This is where the "owner" is redirected after logging in or registering.  The main components are the side navigation bar and the main viewing component.  The viewing component could contain owner specific "widgets" that allow them buttons and views to specific information they would like to see right away.
 
 [[/img/IMG_0972.jpg|Dashboard View]]
 
