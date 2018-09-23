@@ -1,3 +1,6 @@
+**September 23, 2018**
+Finalized rough sketches for M5. 
+
 **September 20, 2018**
 Worked on rough sketches of pages for app
 
