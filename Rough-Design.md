@@ -14,6 +14,8 @@ This is where the "owner" is redirected after logging in or registering.  The ma
 
 ## Floor Plan Builder [Design 2]
 
+[[/img/IMG_R3.jpg|Floor Plan Design 2]]
+
 ## Store Manager View of Dashboard
 
 ## Reservations View of Dashboard
