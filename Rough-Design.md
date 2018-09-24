@@ -10,6 +10,8 @@ This is where the "owner" is redirected after logging in or registering.  The ma
 
 ## Floor Plan Builder [Design 1]
 
+[[/img/IMG_R2.jpg|Floor Plan Design 1]]
+
 ## Floor Plan Builder [Design 2]
 
 ## Store Manager View of Dashboard
