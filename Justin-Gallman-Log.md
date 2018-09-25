@@ -1,3 +1,9 @@
+**September 25, 2018**
+Met with Dr. Vidal. See Vidal meeting notes.
+
+**September 24, 2018**
+Met with team to discuss which frameworks to use and go over ideas of the vision of the app.
+
 **September 23, 2018**
 Finalized rough sketches for M5. 
 
