@@ -1,4 +1,8 @@
-## September 16, 2018
+## September 30, 2018
+
+Worked with team mates to build our detailed design in Draw.io.  Downloaded a virtual machine to try and get Angular2-Meteor to work.  Still struggling immensely to get our core file structure build in angualr2-meteor.
+
+## September 23, 2018
 
 Talked with team mates about different components and aspects we wanted to incorporate into our application.  Drew rough designs for the landing page, dashboard view, and hosting view of the dashboard.
 
