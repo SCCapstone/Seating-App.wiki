@@ -1,3 +1,6 @@
+**September 30, 2018**
+Worked on Drawings for MS6
+
 **September 25, 2018**
 Met with Dr. Vidal. See Vidal meeting notes.
 
