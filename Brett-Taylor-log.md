@@ -9,3 +9,6 @@ Went over the notes from the "online" meeting with Dr. Vidal. Watched the design
 
 **SEPTEMBER 23RD**
 Designed the reservations slide for milestone 5 and collaborated with the team on future, more detailed designs. We planned to move our group's meeting day closer this week so we can have a solid understanding of the plan and each other's ideas before our meeting with Dr. Vidal.
+
+**SEPTEMBER 30TH**
+Worked on the detail design which was due on Sunday, the 30th. I worked mostly on the Reservation screen of the design. Met with the team and communicated over the internet to ensure the design turned out the way we desired. Did a bit of research on the frameworks of the app. I will need to further familiarize myself with the frameworks throughout the next week.
