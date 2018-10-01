@@ -5,3 +5,5 @@
 9/9/18 - 9/15/18 - Watched teamwork and design lectures, had first "meeting" online with Prof. Vidal.
 
 9/16/18 - 9/22/18 - Watched more lectures, worked with team members to create some rough sketches of what our app could look like.
+
+9/23/18 - 9/30/18 - Worked with teammates to complete our detailed design. I primarily worked on the live map view and floorplan editor.
