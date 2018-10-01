@@ -1,20 +1,20 @@
 ## Landing Page
 [[/img/landing.jpg|Landing Page]]
 
-## Landing Page
+## Live View
 [[/img/liveview.jpg|Live View Page]]
 
-## Landing Page
+## Reservations
 [[/img/reservation.jpg|Reservation Page]]
 
-## Landing Page
+## Store Manager 1
 [[/img/sm1.jpg|Store Manager Page]]
 
-## Landing Page
+## Store Manager 2
 [[/img/sm2.jpg|Store Manager 2 Page]]
 
-## Landing Page
+## Floor Plan Editor
 [[/img/floorplan.jpg|Floor Plan Page]]
 
-## Landing Page
+## Account Setting Page
 [[/img/account.jpg|Account Page]]
