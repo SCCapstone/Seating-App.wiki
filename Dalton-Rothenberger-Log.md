@@ -3,3 +3,5 @@
 9/2/18 - 9/8/18 - Had first group meeting, discussed design ideas and strategies.
 
 9/9/18 - 9/15/18 - Watched teamwork and design lectures, had first "meeting" online with Prof. Vidal.
+
+9/16/18 - 9/22/18 - Watched more lectures, worked with team members to create some rough sketches of what our app could look like.

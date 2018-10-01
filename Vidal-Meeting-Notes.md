@@ -1,3 +1,16 @@
+### Sep 25, 2018
+
+Using [Express web framework (Node.js/JavaScript)](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs)
+
+[Web framework rankings](https://hotframeworks.com/)
+
+Try [Creating an app](https://www.meteor.com/tutorials/angular/creating-an-app) tutorial.
+
+For next meeting:
+- Everyone learn your platform
+- Detailed design 
+
+
 ### Sep 11, 2018
 
 USC closed so we [discussed online](https://github.com/orgs/SCCapstone/teams/seating-app/discussions/2).

@@ -1,0 +1,1 @@
+Placeholder text for the pictures from draw.io (MS6)

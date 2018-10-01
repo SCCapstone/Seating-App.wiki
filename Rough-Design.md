@@ -10,9 +10,13 @@ This is where the "owner" is redirected after logging in or registering.  The ma
 
 ## Floor Plan Builder [Design 1]
 
+Tables can be color coded to each section for the wait staff. As well as adjusted if tables are moved together for large parties. When table is clicked, takes to details component page for statistics. Tables could also be marked with an exclamation point if they need to be bussed or something.
+
 [[/img/IMG_R2.jpg|Floor Plan Design 1]]
 
 ## Floor Plan Builder [Design 2]
+The floor plan builder is the screen where restaurant owners/managers can build out the layout of their restaurants. It will have the same sidebar as the rest of the webapp, along with an additional toolbar along the top. This toolbar will contain all of the tools needed for adding tables, walls, and more to the floorplan.
+[[/img/IMG_R3.jpg|Floor Plan Design 2]]
 
 ## Store Manager View of Dashboard
 
