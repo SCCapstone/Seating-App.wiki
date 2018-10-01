@@ -6,3 +6,5 @@
 
 9/23/2018 - Watched lecture videos and worked on design ideas. 
 
+9/30/2018 - Met with team and worked on cohesive design. Used Draw.io to create screens. Watched lecture videos. 
+
