@@ -12,3 +12,5 @@ Designed the reservations slide for milestone 5 and collaborated with the team o
 
 **SEPTEMBER 30TH**
 Worked on the detail design which was due on Sunday, the 30th. I worked mostly on the Reservation screen of the design. Met with the team and communicated over the internet to ensure the design turned out the way we desired. Did a bit of research on the frameworks of the app. I will need to further familiarize myself with the frameworks throughout the next week.
+**OCTOBER 7TH**
+Downloaded angular and started the tutorial. Prepared to create and finish the requirements of the application for milestone 7. Continued to communicate with the team.
