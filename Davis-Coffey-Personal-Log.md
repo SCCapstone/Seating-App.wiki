@@ -8,3 +8,5 @@
 
 9/30/2018 - Met with team and worked on cohesive design. Used Draw.io to create screens. Watched lecture videos. 
 
+10/7/2018 - Downloaded angular and began working through tutorial. Watched lecture videos. Continued to discuss design with team. 
+
