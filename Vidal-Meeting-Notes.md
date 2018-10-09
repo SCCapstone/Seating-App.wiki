@@ -9,7 +9,8 @@ Design looks good. Has more features than required for this course.
 [ng-book: The Complete Book on Angular 6](https://www.ng-book.com/2/)
 
 For next meeting:
-- requiremnts: list of features. Prioritize, leave some as "optional".
+- requirements: list of features. Prioritize, leave some as "optional".
+- learn MEAN
 
 ### Sep 25, 2018
 
