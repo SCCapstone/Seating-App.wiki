@@ -7,3 +7,6 @@
 9/16/18 - 9/22/18 - Watched more lectures, worked with team members to create some rough sketches of what our app could look like.
 
 9/23/18 - 9/30/18 - Worked with teammates to complete our detailed design. I primarily worked on the live map view and floorplan editor.
+
+10/1/18 - 10/7/18
+Attempted to find information on meteor, but was largely unsuccessful. Decided with group to use a MEAN stack instead. Watched mean stack tutorials
