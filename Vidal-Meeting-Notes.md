@@ -1,3 +1,16 @@
+### Oct 9, 2018
+
+Will be using MEAN. Will be deploying to AWS.
+
+(meteor angular dying??)
+
+Design looks good. Has more features than required for this course.
+
+[ng-book: The Complete Book on Angular 6](https://www.ng-book.com/2/)
+
+For next meeting:
+- requiremnts: list of features. Prioritize, leave some as "optional".
+
 ### Sep 25, 2018
 
 Using [Express web framework (Node.js/JavaScript)](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs)
@@ -9,7 +22,6 @@ Try [Creating an app](https://www.meteor.com/tutorials/angular/creating-an-app) 
 For next meeting:
 - Everyone learn your platform
 - Detailed design 
-
 
 ### Sep 11, 2018
 
