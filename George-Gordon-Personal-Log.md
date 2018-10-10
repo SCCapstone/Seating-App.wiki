@@ -1,3 +1,7 @@
+## October 7, 2018 - (Written on 10/10/18)
+
+We decided on using a MEAN Stack (MongoDB/Express/Angular/Node) rather than Angular with Meteor.  A few of us had serious issues trying to get Angular Meteor up and properly working.
+
 ## September 30, 2018
 
 Worked with team mates to build our detailed design in Draw.io.  Downloaded a virtual machine to try and get Angular2-Meteor to work.  Still struggling immensely to get our core file structure build in angualr2-meteor.
