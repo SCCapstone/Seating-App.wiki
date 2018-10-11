@@ -51,6 +51,9 @@ This is where the user lands when our URL is entered.  It will have a small abou
 #### View:
 [[/img/landing.jpg|Landing Page]]
 
+<br>
+[Back to top](#all-core-features)
+
 ***
 
 ### Live View
@@ -78,6 +81,8 @@ This is the live view page, or the landing page after logging in or signing up. 
 #### View:
 [[/img/liveview.jpg|Live View Page]]
 
+<br>
+[Back to top](#all-core-features)
 
 ***
 
@@ -98,6 +103,9 @@ The reservation screen is a more detailed view of reservations.  You will be abl
 
 #### View:
 [[/img/reservation.jpg|Reservation Page]]
+
+<br>
+[Back to top](#all-core-features)
 
 ***
 
@@ -140,6 +148,9 @@ The owner of a restaurant will be able to manage everything they need from this 
 [[/img/sm1.jpg|Store Manager Page]]
 [[/img/sm2.jpg|Store Manager 2 Page]]
 
+<br>
+[Back to top](#all-core-features)
+
 ***
 
 ### Floor Plan Editor
@@ -159,6 +170,9 @@ Users will be able to build their own floor plans here.  They will be able to se
 #### View:
 [[/img/floorplan.jpg|Floor Plan Page]]
 
+<br>
+[Back to top](#all-core-features)
+
 ***
 
 ### Account Settings
@@ -175,6 +189,9 @@ Users will be able to manage basic account settings from changing an email or pa
 
 #### View:
 [[/img/account.jpg|Account Page]]
+
+<br>
+[Back to top](#all-core-features)
 
 ***
 
