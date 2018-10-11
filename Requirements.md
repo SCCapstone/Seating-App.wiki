@@ -19,11 +19,17 @@
 `6.2`  General Settings Component <br>
 
 #### More detailed descriptions labeled out by section below.
-[create an anchor](#anchors-in-markdown)
-[create an anchor](#anchors-in-markdown)
-[create an anchor](#anchors-in-markdown)
-[create an anchor](#anchors-in-markdown)
-[create an anchor](#anchors-in-markdown)
+[Landing Page](### Landing Page)
+<br>
+[Live View](### Live View)
+<br>
+[Reservations](#anchors-in-markdown)
+<br>
+[Store Manager](#anchors-in-markdown)
+<br>
+[Floor Plan Editor](#anchors-in-markdown)
+<br>
+[Account Settings](#anchors-in-markdown)
 ***
 ### Landing Page
 #### Core Features:
