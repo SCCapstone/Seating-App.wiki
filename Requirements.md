@@ -23,13 +23,13 @@
 ### Landing Page
 #### Core Features:
 `1.1`  Login Component <br>
-> Test
+> How users login, will check email and password against our User database
 
 `1.2`  Registration Component <br>
-> Test
+> How users register, will allow them to create an account with a email, password, and then verifying that password.
 
 `1.3`  About Component <br>
-> Test
+> Simple model that describes what our app offers to potential users.
 
 #### Basic Features:
 `1.a`  Logo Component <br>
