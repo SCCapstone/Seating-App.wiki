@@ -19,17 +19,17 @@
 `6.2`  General Settings Component <br>
 
 #### More detailed descriptions labeled out by section below.
-[Landing Page](#landing-page)
+`1`[Landing Page](#landing-page)
 <br>
-[Live View](#live-view)
+`2`[Live View](#live-view)
 <br>
-[Reservations](#reservations)
+`3`[Reservations](#reservations)
 <br>
-[Store Manager](#store-manager)
+`4`[Store Manager](#store-manager)
 <br>
-[Floor Plan Editor](#floor-plan-editor)
+`5`[Floor Plan Editor](#floor-plan-editor)
 <br>
-[Account Settings](#account-settings)
+`6`[Account Settings](#account-settings)
 ***
 ### Landing Page
 #### Core Features:
