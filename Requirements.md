@@ -1,6 +1,8 @@
 ### Landing Page
-#### Purpose:
+#### Purpose:  A landing page when our url is entered.
 #### Features:
+
+***
 
 ### Live View
 
