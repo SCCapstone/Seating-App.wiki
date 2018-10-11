@@ -42,28 +42,14 @@ The reservation screen is a more detailed view of reservations.  You will be abl
 
 ***
 
-### Store Manager 1
+### Store Manager
 #### Core Features:
-`1.1`  Login Component <br>
-`1.2`  Registration Component <br>
-`1.3`  About Component <br>
+`4.1`  Login Component <br>
+`4.2`  Registration Component <br>
+`4.3`  About Component <br>
 
 #### Basic Features:
-`1.a`  Logo Component <br>
-
-#### Purpose:
-Test.
-
-***
-
-### Store Manager 2
-#### Core Features:
-`1.1`  Login Component <br>
-`1.2`  Registration Component <br>
-`1.3`  About Component <br>
-
-#### Basic Features:
-`1.a`  Logo Component <br>
+`4.a`  Logo Component <br>
 
 #### Purpose:
 Test.
@@ -72,12 +58,12 @@ Test.
 
 ### Floor Plan Editor
 #### Core Features:
-`1.1`  Login Component <br>
-`1.2`  Registration Component <br>
-`1.3`  About Component <br>
+`5.1`  Login Component <br>
+`5.2`  Registration Component <br>
+`5.3`  About Component <br>
 
 #### Basic Features:
-`1.a`  Logo Component <br>
+`5.a`  Logo Component <br>
 
 #### Purpose:
 Test.
@@ -86,12 +72,12 @@ Test.
 
 ### Account Settings
 #### Core Features:
-`1.1`  Login Component <br>
-`1.2`  Registration Component <br>
-`1.3`  About Component <br>
+`6.1`  Login Component <br>
+`6.2`  Registration Component <br>
+`6.3`  About Component <br>
 
 #### Basic Features:
-`1.a`  Logo Component <br>
+`6.a`  Logo Component <br>
 
 #### Purpose:
 Test.
