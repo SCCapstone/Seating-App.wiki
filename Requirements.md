@@ -57,7 +57,7 @@ The reservation screen is a more detailed view of reservations.  You will be abl
 `4.4.a`  Server Manage Component <br>
 
 #### Purpose:
-Test.
+The owner of a restaurant will be able to manage everything they need from this section.  They will be able to add multiple stores, and assign Hosts or Servers to those specific stores.  There will also be a link to a floor plan editor (described below) and will be able to assign different stores to different floor plans.
 
 ***
 
