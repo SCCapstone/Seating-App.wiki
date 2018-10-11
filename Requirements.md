@@ -45,9 +45,17 @@ This is where the user lands when our URL is entered.  It will have a small abou
 ### Live View
 #### Core Features:
 `2.1`  Navbar Component (*Repeating Component)<br>
+> Navbar will allow routing throughout our app through the use of directed buttons.
+
 `2.2`  Live View Floor Plan <br>
+> The floor plan that appears on initial login will be a boilerplate example.  Once the user has set up a store, built and assigned a floor plan, they will be able to view it through the live view.  It will allow for hosts and servers to manage tables at that store, and also allow user to track statistical data based on tables, times, etc.
+
 `2.3`  Guests Component <br>
+> Shows current and future reservations for that store on this day.
+
 `2.4`  Server Component (*Not in designs) <br>
+> Shows current servers working, will be able to add or remove based on if they are working that day or not.  Can assign servers to specific tables to track guest counts.
+
 
 #### Basic Features:
 `2.1.a`  Logo / User Profile at top of Navbar <br>
@@ -65,7 +73,11 @@ This is the live view page, or the landing page after logging in or signing up. 
 ### Reservations
 #### Core Features:
 `3.1`  Reservation Header (Add, Edit, Delete) <br>
+> Allows users, or hosts to add, edit, or delete current, past, or future reservations for a specific store on a specific date.
+
 `3.2`  Registration View Component <br>
+> Shows the data based on a set preference. I.e Store 1 on 10/10/18.
+
 
 #### Basic Features:
 `3.1.a`  Reservation Table (Name, Party Size, Time, Other) <br>
@@ -81,16 +93,34 @@ The reservation screen is a more detailed view of reservations.  You will be abl
 ### Store Manager
 #### Core Features:
 `4.1`  Add Store Component <br>
+> Allows users to add multiple stores.
+
 `4.2`  Store Statistic Component <br>
+> Shows statistics based on a store name and date, along with how they want to sort the data.
+
 `4.3`  Add Host Component <br>
+> Allows users to add hosts, and can assign them to specific stores.  This will allow users to restrict what specific hosts can view, edit, or change.
+
 `4.4`  Add Server Component <br>
+> Allows users to add servers.  Like hosts, they can assign servers to specific stores that way there isn't extra redundancy.  I.e a server is likely to serve at two different stores, so you only want to see servers that work at that specific store.
+
 
 #### Basic Features:
 `4.1.a`  Floorplan Editor Routing <br>
+> Most likely going to open a model or take you to a sub screen allowing you access to the Floor Plan Editor (described below).
+
 `4.1.b`  Store Manage Component <br>
+> Users can edit the stores they have created.  This could be assigning more or new floor plans, to changing the current floor plan. They will be able to change the store name, and also see what servers and hosts are assigned to each store individually.
+
 `4.2.a`  Statistic Plugin (*) <br>
+> Allows users to see store data, and organize or view it as they would like too.  Most likely going to be using a plugin to manage the data manipulation.
+
 `4.3.a`  Host Manage Component <br>
+> Allows users to manage hosts they have created.  This could everything from changing the store locations they work at, to changing their name, or what they have permission to view.
+
 `4.4.a`  Server Manage Component <br>
+> Allows users to manage servers they have created.  This could be changing the store locations they work at to changing their name.
+
 
 #### Purpose:
 The owner of a restaurant will be able to manage everything they need from this section.  They will be able to add multiple stores, and assign Hosts or Servers to those specific stores.  There will also be a link to a floor plan editor (described below) and will be able to assign different stores to different floor plans.
@@ -104,6 +134,8 @@ The owner of a restaurant will be able to manage everything they need from this 
 ### Floor Plan Editor
 #### Core Features:
 `5.1`  Floor Plan Editor Header <br>
+> Users can drag and drop a variety of different types of tables.  Also have access to tools for building walls, or adding structural objects that may create a better sense of a floor plan.
+
 `5.2`  Floor Plan View <br>
 
 #### Basic Features:
@@ -121,7 +153,11 @@ Users will be able to build their own floor plans here.  They will be able to se
 ### Account Settings
 #### Core Features:
 `6.1`  Profile Component <br>
+> Allows users to manage profile settings.
+
 `6.2`  General Settings Component <br>
+> Allows users to manage general account settings.
+
 
 #### Purpose:
 Users will be able to manage basic account settings from changing an email or password to setting preferences.
