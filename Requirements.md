@@ -19,7 +19,7 @@
 `6.2`  General Settings Component <br>
 
 #### More detailed descriptions labeled out by section below.
-[Landing Page](###-Landing-Page)
+[Landing Page](#landing-page)
 <br>
 [Live View](### Live View)
 <br>
