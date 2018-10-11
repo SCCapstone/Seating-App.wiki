@@ -63,15 +63,15 @@ The owner of a restaurant will be able to manage everything they need from this 
 
 ### Floor Plan Editor
 #### Core Features:
-`5.1`  Login Component <br>
-`5.2`  Registration Component <br>
-`5.3`  About Component <br>
+`5.1`  Floor Plan Editor Header <br>
+`5.2`  Floor Plan View <br>
 
 #### Basic Features:
-`5.a`  Logo Component <br>
+`5.1.a`  Table Selector <br>
+`5.1.b`  Tool Selector <br>
 
 #### Purpose:
-Test.
+Users will be able to build their own floor plans here.  They will be able to select a variety of tables and drag and drop into the floor plan.  They will then be able to save these floor plans and assign them to different stores they've created.
 
 ***
 
