@@ -77,15 +77,11 @@ Users will be able to build their own floor plans here.  They will be able to se
 
 ### Account Settings
 #### Core Features:
-`6.1`  Login Component <br>
-`6.2`  Registration Component <br>
-`6.3`  About Component <br>
-
-#### Basic Features:
-`6.a`  Logo Component <br>
+`6.1`  Profile Component <br>
+`6.2`  General Settings Component <br>
 
 #### Purpose:
-Test.
+Users will be able to manage basic account settings from changing an email or password to setting preferences.
 
 ***
 
