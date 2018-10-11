@@ -1,6 +1,9 @@
 ### Landing Page
-#### Purpose:  A landing page when our url is entered.
-#### Features:
+#### Purpose:
+This is where the user lands when our URL is entered.  It will have a small about section that explains the functionality of our App and what we can do for potential users.  Next to the about section will be a login and registration, allowing users to create an account or login to an existing account.
+#### Core Features:
+
+#### Basic Features:
 
 ***
 
