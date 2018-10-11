@@ -30,7 +30,9 @@
 `5`[Floor Plan Editor](#floor-plan-editor)
 <br>
 `6`[Account Settings](#account-settings)
+
 ***
+
 ### Landing Page
 #### Core Features:
 `1.1`  Login Component <br>
@@ -53,6 +55,7 @@ This is where the user lands when our URL is entered.  It will have a small abou
 
 <br>
 [Back to top](#all-core-features)
+<br>
 
 ***
 
@@ -83,6 +86,7 @@ This is the live view page, or the landing page after logging in or signing up. 
 
 <br>
 [Back to top](#all-core-features)
+<br>
 
 ***
 
@@ -106,6 +110,7 @@ The reservation screen is a more detailed view of reservations.  You will be abl
 
 <br>
 [Back to top](#all-core-features)
+<br>
 
 ***
 
@@ -150,6 +155,7 @@ The owner of a restaurant will be able to manage everything they need from this 
 
 <br>
 [Back to top](#all-core-features)
+<br>
 
 ***
 
@@ -172,6 +178,7 @@ Users will be able to build their own floor plans here.  They will be able to se
 
 <br>
 [Back to top](#all-core-features)
+<br>
 
 ***
 
@@ -192,6 +199,7 @@ Users will be able to manage basic account settings from changing an email or pa
 
 <br>
 [Back to top](#all-core-features)
+<br>
 
 ***
 
