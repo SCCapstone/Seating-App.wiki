@@ -32,6 +32,9 @@
 #### Purpose:
 This is where the user lands when our URL is entered.  It will have a small about section that explains the functionality of our App and what we can do for potential users.  Next to the about section will be a login and registration, allowing users to create an account or login to an existing account.
 
+#### View:
+[[/img/landing.jpg|Landing Page]]
+
 ***
 
 ### Live View
@@ -48,6 +51,10 @@ This is where the user lands when our URL is entered.  It will have a small abou
 #### Purpose:
 This is the live view page, or the landing page after logging in or signing up.  This is also what the hosts will use to sit, manage, and control guests and servers.  You will be able to drag current or upcoming guests onto the floor plan which will then change the table to show that it is sat.  You will also be able to assign tables to specific servers, allowing you to track guest counts per server.
 
+#### View:
+[[/img/liveview.jpg|Live View Page]]
+
+
 ***
 
 ### Reservations
@@ -60,6 +67,9 @@ This is the live view page, or the landing page after logging in or signing up. 
 
 #### Purpose:
 The reservation screen is a more detailed view of reservations.  You will be able to Add, Edit, and Delete reservations from this screen as well.  Not only upcoming and current reservations will be displayed, but should also show total (or all) reservations for that day.  You should also be able to view past or future dates to see reservations for that specific date.
+
+#### View:
+[[/img/reservation.jpg|Reservation Page]]
 
 ***
 
@@ -80,6 +90,10 @@ The reservation screen is a more detailed view of reservations.  You will be abl
 #### Purpose:
 The owner of a restaurant will be able to manage everything they need from this section.  They will be able to add multiple stores, and assign Hosts or Servers to those specific stores.  There will also be a link to a floor plan editor (described below) and will be able to assign different stores to different floor plans.
 
+#### View:
+[[/img/sm1.jpg|Store Manager Page]]
+[[/img/sm2.jpg|Store Manager 2 Page]]
+
 ***
 
 ### Floor Plan Editor
@@ -94,6 +108,9 @@ The owner of a restaurant will be able to manage everything they need from this 
 #### Purpose:
 Users will be able to build their own floor plans here.  They will be able to select a variety of tables and drag and drop into the floor plan.  They will then be able to save these floor plans and assign them to different stores they've created.
 
+#### View:
+[[/img/floorplan.jpg|Floor Plan Page]]
+
 ***
 
 ### Account Settings
@@ -103,6 +120,9 @@ Users will be able to build their own floor plans here.  They will be able to se
 
 #### Purpose:
 Users will be able to manage basic account settings from changing an email or password to setting preferences.
+
+#### View:
+[[/img/account.jpg|Account Page]]
 
 ***
 
