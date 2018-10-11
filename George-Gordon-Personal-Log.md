@@ -1,3 +1,7 @@
+## October 14, 2018
+
+Wrote out the Requirements page, listed and described core features.  Bought tutorial for the group on a MEAN stack. 
+
 ## October 7, 2018 - (Written on 10/10/18)
 
 We decided on using a MEAN Stack (MongoDB/Express/Angular/Node) rather than Angular with Meteor.  A few of us had serious issues trying to get Angular Meteor up and properly working.
