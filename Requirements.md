@@ -53,7 +53,6 @@ This is where the user lands when our URL is entered.  It will have a small abou
 #### View:
 [[/img/landing.jpg|Landing Page]]
 
-<br>
 [Back to top](#all-core-features)
 <br>
 
