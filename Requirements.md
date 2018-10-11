@@ -21,15 +21,15 @@
 #### More detailed descriptions labeled out by section below.
 [Landing Page](#landing-page)
 <br>
-[Live View](### Live View)
+[Live View](#live-view)
 <br>
-[Reservations](#anchors-in-markdown)
+[Reservations](#reservations)
 <br>
-[Store Manager](#anchors-in-markdown)
+[Store Manager](#store-manager)
 <br>
-[Floor Plan Editor](#anchors-in-markdown)
+[Floor Plan Editor](#floor-plan-editor)
 <br>
-[Account Settings](#anchors-in-markdown)
+[Account Settings](#account-settings)
 ***
 ### Landing Page
 #### Core Features:
