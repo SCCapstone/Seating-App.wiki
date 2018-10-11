@@ -23,9 +23,9 @@
 ### Landing Page
 #### Core Features:
 `1.1`  Login Component <br>
->>  TEst
+>>  TEst  <br>
 `1.2`  Registration Component <br>
->>  Test
+>>  Test  <br>
 `1.3`  About Component <br>
 
 #### Basic Features:
