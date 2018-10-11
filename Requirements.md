@@ -21,7 +21,8 @@ This is where the user lands when our URL is entered.  It will have a small abou
 `2.4`  Server Component (*Not in designs) <br>
 
 #### Basic Features:
-`2.a`  Logo / User Profile at top of Navbar <br>
+`2.1.a`  Logo / User Profile at top of Navbar <br>
+`2.1.b`  Navbar Buttons and Routing <br>
 
 #### Purpose:
 This is the live view page, or the landing page after logging in or signing up.  This is also what the hosts will use to sit, manage, and control guests and servers.  You will be able to drag current or upcoming guests onto the floor plan which will then change the table to show that it is sat.  You will also be able to assign tables to specific servers, allowing you to track guest counts per server.
@@ -30,15 +31,14 @@ This is the live view page, or the landing page after logging in or signing up. 
 
 ### Reservations
 #### Core Features:
-`1.1`  Login Component <br>
-`1.2`  Registration Component <br>
-`1.3`  About Component <br>
+`3.1`  Reservation Header (Add, Edit, Delete) <br>
+`3.2`  Registration View Component <br>
 
 #### Basic Features:
-`1.a`  Logo Component <br>
+`3.1.a`  Reservation Table (Name, Party Size, Time, Other) <br>
 
 #### Purpose:
-Test.
+The reservation screen is a more detailed view of reservations.  You will be able to Add, Edit, and Delete reservations from this screen as well.  Not only upcoming and current reservations will be displayed, but should also show total (or all) reservations for that day.  You should also be able to view past or future dates to see reservations for that specific date.
 
 ***
 
