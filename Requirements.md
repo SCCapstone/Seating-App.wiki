@@ -18,7 +18,7 @@
 `6.1`  Profile Component <br>
 `6.2`  General Settings Component <br>
 
-#### Detailed Features Listed Below
+#### More detailed descriptions labeled out by section below.
 ***
 ### Landing Page
 #### Core Features:
