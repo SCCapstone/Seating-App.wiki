@@ -24,9 +24,12 @@
 #### Core Features:
 `1.1`  Login Component <br>
 > Test
+
 `1.2`  Registration Component <br>
+> Test
 
 `1.3`  About Component <br>
+> Test
 
 #### Basic Features:
 `1.a`  Logo Component <br>
