@@ -19,6 +19,11 @@
 `6.2`  General Settings Component <br>
 
 #### More detailed descriptions labeled out by section below.
+[create an anchor](#anchors-in-markdown)
+[create an anchor](#anchors-in-markdown)
+[create an anchor](#anchors-in-markdown)
+[create an anchor](#anchors-in-markdown)
+[create an anchor](#anchors-in-markdown)
 ***
 ### Landing Page
 #### Core Features:
