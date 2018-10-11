@@ -44,12 +44,17 @@ The reservation screen is a more detailed view of reservations.  You will be abl
 
 ### Store Manager
 #### Core Features:
-`4.1`  Login Component <br>
-`4.2`  Registration Component <br>
-`4.3`  About Component <br>
+`4.1`  Add Store Component <br>
+`4.2`  Store Statistic Component <br>
+`4.3`  Add Host Component <br>
+`4.4`  Add Server Component <br>
 
 #### Basic Features:
-`4.a`  Logo Component <br>
+`4.1.a`  Floorplan Editor Routing <br>
+`4.1.b`  Store Manage Component <br>
+`4.2.a`  Statistic Plugin (*) <br>
+`4.3.a`  Host Manage Component <br>
+`4.4.a`  Server Manage Component <br>
 
 #### Purpose:
 Test.
