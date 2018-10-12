@@ -1,3 +1,9 @@
+**October 11, 2018**
+Worked on requirements page (M7) and peronal repo for M3. 
+
+**October 9, 2018**
+Met with Vidal.
+
 **September 30, 2018**
 Worked on Drawings for MS6
 
