@@ -1,5 +1,5 @@
 **October 11, 2018**
-Worked on requirements page (M7) and peronal repo for M3. 
+Worked on requirements page (M7) and [personal repo for M3](https://github.com/SCCapstone/m3-KingLuvely)
 
 **October 9, 2018**
 Met with Vidal.
