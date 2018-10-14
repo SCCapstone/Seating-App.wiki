@@ -1,3 +1,9 @@
+**October 14, 2018**
+Finished up milestone 3 for personal project/research. Recorded Youtube video and sent to TAs since I made app on my desktop and could not bring over to laptop to show TAs in person.
+
+**October 13, 2018**
+Worked on Project for M3.
+
 **October 11, 2018**
 Worked on requirements page (M7) and [personal repo for M3](https://github.com/SCCapstone/m3-KingLuvely)
 
