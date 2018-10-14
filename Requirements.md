@@ -9,6 +9,7 @@
 `2`  **Reservations**
 > `3.1`  Reservation Header (Add, Edit, Delete) <br>
 > `3.2`  Registration View Component <br>
+
 `3`  **Floor Plan Editor**
 > `5.1`  Floor Plan Editor Header <br>
 > `5.2`  Floor Plan View <br>
