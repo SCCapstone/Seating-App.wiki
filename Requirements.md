@@ -1,5 +1,30 @@
 ***
-### All Core Features
+### Priority Stack of Core Features
+`1`  **Store Manager**
+> `4.1`  Add Store Component <br>
+> `4.2`  Store Statistic Component <br>
+> `4.3`  Add Host Component <br>
+> `4.4`  Add Server Component <br>
+`2`  **Reservations**
+> `3.1`  Reservation Header (Add, Edit, Delete) <br>
+> `3.2`  Registration View Component <br>
+`3`  **Floor Plan Editor**
+> `5.1`  Floor Plan Editor Header <br>
+> `5.2`  Floor Plan View <br>
+`4`  **Live View**
+> `2.1`  Navbar Component (*Repeating Component)<br>
+> `2.2`  Live View Floor Plan <br>
+> `2.3`  Guests Component <br>
+> `2.4`  Server Component (*Not in designs) <br>
+`5`  **Landing View**
+> `1.1`  Login Component <br>
+> `1.2`  Registration Component <br>
+> `1.3`  About Component <br>
+`6`  **Account Component**
+> `6.1`  Profile Component <br>
+> `6.2`  General Settings Component <br>
+
+......
 `1.1`  Login Component <br>
 `1.2`  Registration Component <br>
 `1.3`  About Component <br>
