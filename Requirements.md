@@ -29,7 +29,7 @@
 > `6.1`  Profile Component <br>
 > `6.2`  General Settings Component <br>
 
-......
+### All Core Features (Sequential Order)
 `1.1`  Login Component <br>
 `1.2`  Registration Component <br>
 `1.3`  About Component <br>
