@@ -10,3 +10,6 @@
 
 10/1/18 - 10/7/18
 Attempted to find information on meteor, but was largely unsuccessful. Decided with group to use a MEAN stack instead. Watched mean stack tutorials
+
+10/8/18 - 10/14/18
+Finished following tutorial and building basic MEAN stack app
