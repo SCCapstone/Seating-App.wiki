@@ -12,4 +12,4 @@
 Attempted to find information on meteor, but was largely unsuccessful. Decided with group to use a MEAN stack instead. Watched mean stack tutorials
 
 10/8/18 - 10/14/18
-Finished following tutorial and building basic MEAN stack app
+Finished following tutorial and building basic MEAN stack app. My personal repo can be found at `https://github.com/SCCapstone/m3-DaltonRothenberger`
