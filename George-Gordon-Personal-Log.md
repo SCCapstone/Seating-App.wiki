@@ -1,6 +1,6 @@
 ## October 14, 2018
 
-Wrote out the Requirements page, listed and described core features.  Bought tutorial for the group on a MEAN stack. 
+Wrote out the Requirements page, listed and described core features.  Bought tutorial for the group on a MEAN stack. Got the backend connected to Angular and our MongoDB database.  Also created personal repo for milestone 3 which can be reached at: https://github.com/SCCapstone/m3-sixtheddie
 
 ## October 7, 2018 - (Written on 10/10/18)
 
