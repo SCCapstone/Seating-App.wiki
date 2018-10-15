@@ -10,3 +10,5 @@
 
 10/7/2018 - Downloaded angular and began working through tutorial. Watched lecture videos. Continued to discuss design with team. 
 
+10/14/2018 - Worked on building simple app using MEAN stack for M3. Followed a tutorial. 
+
