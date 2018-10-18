@@ -12,7 +12,7 @@ Landing Page URL: **`seating-app.com/`**
 
 [[/img/landing.jpg|Landing Page]]
 
-Live View URL: **`seating-app.com/dashboard=id`**
+Live View URL: **`seating-app.com/dashboard=id/liveview`**
 
 [[/img/liveview.jpg|Live View Page]]
 
