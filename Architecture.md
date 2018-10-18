@@ -8,6 +8,25 @@ For instance, `myapp.com/` would be our landing page that displays three compone
 
 #### List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.
 
+Landing Page
+[[/img/landing.jpg|Landing Page]]
+
+Live View
+[[/img/liveview.jpg|Live View Page]]
+
+Reservations
+[[/img/reservation.jpg|Reservation Page]]
+
+Store Manager 1
+[[/img/sm1.jpg|Store Manager Page]]
+[[/img/sm2.jpg|Store Manager 2 Page]]
+
+Floor Plan Editor
+[[/img/floorplan.jpg|Floor Plan Page]]
+
+Account Setting Page
+[[/img/account.jpg|Account Page]]
+
 #### If implementing a REST API, document it. List all methods, parameters, and give English description of what they do.
 
 #### The Views of your app. Typically a webpage includes multitple views. For example, this webpage has a Header, Menu, and Content views (at least).
