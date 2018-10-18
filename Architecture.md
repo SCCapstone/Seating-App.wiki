@@ -8,28 +8,34 @@ For instance, `seating-app.com/` would be our landing page that displays three c
 
 #### List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.
 
-Landing Page URL: **`seating-app.com/`**
+Landing Page URL: <br>
+**`seating-app.com/`**
 
 [[/img/landing.jpg|Landing Page]]
 
-Live View URL: **`seating-app.com/dashboard=id/liveview`**
+Live View URL: <br>
+**`seating-app.com/dashboard=id/liveview`**
 
 [[/img/liveview.jpg|Live View Page]]
 
-Reservations URL: **`seating-app.com/dashboard=id/reservations`**
+Reservations URL: <br>
+**`seating-app.com/dashboard=id/reservations`**
 
 [[/img/reservation.jpg|Reservation Page]]
 
-Store Manager 1 URL: **`seating-app.com/dashboard=id/manager`**
+Store Manager 1 URL: <br>
+**`seating-app.com/dashboard=id/manager`**
 
 [[/img/sm1.jpg|Store Manager Page]]
 [[/img/sm2.jpg|Store Manager 2 Page]]
 
-Floor Plan Editor URL: **`seating-app.com/dashboard=id/manager/floorplan`**
+Floor Plan Editor URL: <br>
+**`seating-app.com/dashboard=id/manager/floorplan`**
 
 [[/img/floorplan.jpg|Floor Plan Page]]
 
-Account Setting Page URL: **`seating-app.com/dashboard=id/settings`**
+Account Setting Page URL: <br>
+**`seating-app.com/dashboard=id/settings`**
 
 [[/img/account.jpg|Account Page]]
 
