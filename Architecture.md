@@ -1,7 +1,10 @@
 #### Is it a SPA or traditional? or mix? Explain.
 
 Our web application will be a SPA (single page application) because we are using Angular.  Angular loads a single `index.html` file that is then changed using an `app-routing` module.  The `app-routing` module uses type script to change the 'appearance' or view that the user sees.  <br>
-The `app-routing` module is also able to add directed routes.  So while we are serving a SPA (single page application), you can still enter a different URL to 'navigate' around the application.  For instance, `myapp.com/` would be our landing page that displays three components.  These three components would be our About Component, Login Component, and Registration Component.  When a user logs in clicking the `Login` button from the Login Component, the route will be changed to `myapp.com/dashboard=id` which will completely change the view through type script.  The same `index.html` document is still the only thing being served, thus being an SPA, but the routing module is able to create URL paths by adjusting components or views displayed.
+
+The `app-routing` module is also able to add directed routes.  So while we are serving a SPA (single page application), you can still enter a different URL to 'navigate' around the application.  <br>
+
+For instance, `myapp.com/` would be our landing page that displays three components.  These three components would be our About Component, Login Component, and Registration Component.  When a user logs in clicking the `Login` button from the Login Component, the route will be changed to `myapp.com/dashboard=id` which will completely change the view through type script.  The same `index.html` document is still the only thing being served, thus being an SPA, but the routing module is able to create URL paths by adjusting components or views displayed. <br>
 
 #### List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.
 
