@@ -8,7 +8,7 @@ For instance, `myapp.com/` would be our landing page that displays three compone
 
 #### List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.
 
-Landing Page URL: `**myapp.com/**`
+Landing Page URL: **`myapp.com/`**
 
 [[/img/landing.jpg|Landing Page]]
 
