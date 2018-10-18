@@ -1,4 +1,4 @@
 ### Pages
 
-[Architecture](https://github.com/SCCapstone/Seating-App/wiki/Architecture)
-[Design](https://github.com/SCCapstone/Seating-App/wiki/Design)
+`M8` [Architecture](https://github.com/SCCapstone/Seating-App/wiki/Architecture) <br>
+`M6` [Design](https://github.com/SCCapstone/Seating-App/wiki/Design) <br>
