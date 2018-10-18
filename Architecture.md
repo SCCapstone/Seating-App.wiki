@@ -6,6 +6,7 @@ The `app-routing` module is also able to add directed routes.  So while we are s
 
 For instance, `seating-app.com/` would be our landing page that displays three components.  These three components would be our About Component, Login Component, and Registration Component.  When a user logs in clicking the `Login` button from the Login Component, the route will be changed to `seating-app.com/dashboard=id` which will completely change the view through type script.  The same `index.html` document is still the only thing being served, thus being an SPA, but the routing module is able to create URL paths by adjusting components or views displayed. <br>
 
+<br>
 #### List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.
 
 Landing Page URL: <br>
@@ -39,10 +40,30 @@ Account Setting Page URL: <br>
 
 [[/img/account.jpg|Account Page]]
 
+<br>
 #### If implementing a REST API, document it. List all methods, parameters, and give English description of what they do.
 
+<br>
 #### The Views of your app. Typically a webpage includes multitple views. For example, this webpage has a Header, Menu, and Content views (at least).
+Landing Page URL: **`seating-app.com/`** <br>
 
+
+Live View URL: **`seating-app.com/dashboard=id/liveview`** <br>
+
+
+Reservations URL: **`seating-app.com/dashboard=id/reservations`** <br>
+
+
+Store Manager 1 URL: **`seating-app.com/dashboard=id/manager`** <br>
+
+
+Floor Plan Editor URL: **`seating-app.com/dashboard=id/manager/floorplan`** <br>
+
+
+Account Setting Page URL: **`seating-app.com/dashboard=id/settings`** <br>
+
+<br>
 #### The Database schema: set of tables/documents with list of attributes and their types. Describe each table and attribute in English.
 
+<br>
 #### List of common queries you expect will be needed. Do any of then need to join tables?
