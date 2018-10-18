@@ -4,28 +4,33 @@ Our web application will be a SPA (single page application) because we are using
 
 The `app-routing` module is also able to add directed routes.  So while we are serving a SPA (single page application), you can still enter a different URL to 'navigate' around the application.  <br>
 
-For instance, `myapp.com/` would be our landing page that displays three components.  These three components would be our About Component, Login Component, and Registration Component.  When a user logs in clicking the `Login` button from the Login Component, the route will be changed to `myapp.com/dashboard=id` which will completely change the view through type script.  The same `index.html` document is still the only thing being served, thus being an SPA, but the routing module is able to create URL paths by adjusting components or views displayed. <br>
+For instance, `seating-app.com/` would be our landing page that displays three components.  These three components would be our About Component, Login Component, and Registration Component.  When a user logs in clicking the `Login` button from the Login Component, the route will be changed to `seating-app.com/dashboard=id` which will completely change the view through type script.  The same `index.html` document is still the only thing being served, thus being an SPA, but the routing module is able to create URL paths by adjusting components or views displayed. <br>
 
 #### List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.
 
-Landing Page URL: **`myapp.com/`**
+Landing Page URL: **`seating-app.com/`**
 
 [[/img/landing.jpg|Landing Page]]
 
-Live View
+Live View URL: **`seating-app.com/dashboard=id`**
+
 [[/img/liveview.jpg|Live View Page]]
 
-Reservations
+Reservations URL: **`seating-app.com/dashboard=id/reservations`**
+
 [[/img/reservation.jpg|Reservation Page]]
 
-Store Manager 1
+Store Manager 1 URL: **`seating-app.com/dashboard=id/manager`**
+
 [[/img/sm1.jpg|Store Manager Page]]
 [[/img/sm2.jpg|Store Manager 2 Page]]
 
-Floor Plan Editor
+Floor Plan Editor URL: **`seating-app.com/dashboard=id/manager/floorplan`**
+
 [[/img/floorplan.jpg|Floor Plan Page]]
 
-Account Setting Page
+Account Setting Page URL: **`seating-app.com/dashboard=id/settings`**
+
 [[/img/account.jpg|Account Page]]
 
 #### If implementing a REST API, document it. List all methods, parameters, and give English description of what they do.
