@@ -67,10 +67,10 @@ Store Manager URL: **`seating-app.com/dashboard=id/manager`** <br>
 Components:
 1. Sidenav Component
 2. Manager Main Component
-2.1. Add Store Component
-2.2. Restaurant Tracker Component
-2.3. Add Host Component
-2.4. Add Server Component
+3. Add Store Component
+4. Restaurant Tracker Component
+5. Add Host Component
+6. Add Server Component
 
 Floor Plan Editor URL: **`seating-app.com/dashboard=id/manager/floorplan`** <br>
 Components:
