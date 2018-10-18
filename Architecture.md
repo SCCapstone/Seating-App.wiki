@@ -23,7 +23,7 @@ Reservations URL: <br>
 
 [[/img/reservation.jpg|Reservation Page]]
 
-Store Manager 1 URL: <br>
+Store Manager URL: <br>
 **`seating-app.com/dashboard=id/manager`**
 
 [[/img/sm1.jpg|Store Manager Page]]
@@ -51,19 +51,38 @@ Components:
 3. Registration Component
 
 Live View URL: **`seating-app.com/dashboard=id/liveview`** <br>
-
+Components:
+1. Sidenav Component
+2. Main View Component (Live View of Floor Plan)
+3. Guest Component
+4. Server Component (Not in design*)
 
 Reservations URL: **`seating-app.com/dashboard=id/reservations`** <br>
+Components:
+1. Sidenav Component
+2. Reservation Header Component
+3. Reservation Main Component
 
-
-Store Manager 1 URL: **`seating-app.com/dashboard=id/manager`** <br>
-
+Store Manager URL: **`seating-app.com/dashboard=id/manager`** <br>
+Components:
+1. Sidenav Component
+2. Manager Main Component
+2.1. Add Store Component
+2.2. Restaurant Tracker Component
+2.3. Add Host Component
+2.4. Add Server Component
 
 Floor Plan Editor URL: **`seating-app.com/dashboard=id/manager/floorplan`** <br>
-
+Components:
+1. Sidenav Component
+2. Floor Plan Header Component
+3. Floor Plan Main Component
 
 Account Setting Page URL: **`seating-app.com/dashboard=id/settings`** <br>
-
+Components:
+1. Sidenav Component
+2. Profile Settings Component
+3. General Settings Component
 
 #### The Database schema: set of tables/documents with list of attributes and their types. Describe each table and attribute in English.
 
