@@ -45,7 +45,10 @@ Account Setting Page URL: <br>
 
 #### The Views of your app. Typically a webpage includes multitple views. For example, this webpage has a Header, Menu, and Content views (at least).
 Landing Page URL: **`seating-app.com/`** <br>
-
+Components:
+1. About Component
+2. Login Component
+3. Registration Component
 
 Live View URL: **`seating-app.com/dashboard=id/liveview`** <br>
 
