@@ -8,7 +8,7 @@
 
 `M5` [Rough Design](https://github.com/SCCapstone/Seating-App/wiki/Rough-Design) <br>
 
-`M4` [Project Description](https://github.com/SCCapstone/Seating-App/wiki/Project-Description) <br>
+`M4` [Project Description](https://github.com/SCCapstone/Seating-App/wiki/Project-Description)
 
 > [Michael Taylor (Persona 1)](https://github.com/SCCapstone/Seating-App/wiki/Michael-Taylor-(Persona-1)) <br>
 > [Randall Thomas (Persona 2)](https://github.com/SCCapstone/Seating-App/wiki/Randall-Thomas-(Persona-2)) <br>
