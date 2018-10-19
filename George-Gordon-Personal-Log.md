@@ -1,3 +1,6 @@
+## October 21, 2018
+Showed TA my own app built in the same framework we are using.  Built a posting form that let you post photos with a title and description, as well as a viewing form where you could view these photo posts and then delete or edit them.  Also worked on milestone 9, build database schema to my best ability. The schema will probably grow exponentially with attributes as we fine tune our utilities and functionality within our web app.
+
 ## October 14, 2018
 
 Wrote out the Requirements page, listed and described core features.  Bought tutorial for the group on a MEAN stack. Got the backend connected to Angular and our MongoDB database.  Also created personal repo for milestone 3 which can be reached at: https://github.com/SCCapstone/m3-sixtheddie
