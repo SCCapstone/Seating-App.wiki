@@ -1,16 +1,18 @@
-[Is it a SPA or traditional? or mix? Explain.](#is-it-a-spa-or-traditional?-or-mix?-explain.)
+### Question Navigation
+[Is it a SPA or traditional? or mix? Explain](#question-1)
 <br>
-[Live View](#live-view)
+[List of URLs you will implement](#question-2)
 <br>
-[Reservations](#reservations)
+[Rest API](#question-3)
 <br>
-[Store Manager](#store-manager)
+[The Views of your app](#question-4)
 <br>
-[Floor Plan Editor](#floor-plan-editor)
+[The Database Schema](#question-5)
 <br>
-[Account Settings](#account-settings)
+[Common Queries](#question-6)
 
 
+### Question 1
 #### Is it a SPA or traditional? or mix? Explain.
 
 Our web application will be a SPA (single page application) because we are using Angular.  Angular loads a single `index.html` file that is then changed using an `app-routing` module.  The `app-routing` module uses type script to change the 'appearance' or view that the user sees.  <br>
@@ -19,6 +21,7 @@ The `app-routing` module is also able to add directed routes.  So while we are s
 
 For instance, `seating-app.com/` would be our landing page that displays three components.  These three components would be our About Component, Login Component, and Registration Component.  When a user logs in clicking the `Login` button from the Login Component, the route will be changed to `seating-app.com/dashboard=id` which will completely change the view through type script.  The same `index.html` document is still the only thing being served, thus being an SPA, but the routing module is able to create URL paths by adjusting components or views displayed. <br>
 
+### Question 2
 #### List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.
 
 Landing Page URL: <br>
@@ -53,10 +56,12 @@ Account Setting Page URL: <br>
 [[/img/account.jpg|Account Page]]
 
 
+### Question 3
 #### If implementing a REST API, document it. List all methods, parameters, and give English description of what they do.
 
 >**NEEDS TO BE DONE**
 
+### Question 4
 #### The Views of your app. Typically a webpage includes multitple views. For example, this webpage has a Header, Menu, and Content views (at least).
 Landing Page URL: **`seating-app.com/`** <br>
 Components:
@@ -98,10 +103,12 @@ Components:
 2. Profile Settings Component
 3. General Settings Component
 
+### Question 5
 #### The Database schema: set of tables/documents with list of attributes and their types. Describe each table and attribute in English.
 
 [[/img/databasemodels.PNG | Database Schema]]
 
+### Question 6
 #### List of common queries you expect will be needed. Do any of then need to join tables?
 
 >**NEEDS TO BE DONE**
