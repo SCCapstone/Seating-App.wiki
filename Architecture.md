@@ -1,10 +1,90 @@
-Is it a SPA or traditional? or mix? Explain. (My web application development lectures explain the difference.)
+#### Is it a SPA or traditional? or mix? Explain.
 
-List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.
+Our web application will be a SPA (single page application) because we are using Angular.  Angular loads a single `index.html` file that is then changed using an `app-routing` module.  The `app-routing` module uses type script to change the 'appearance' or view that the user sees.  <br>
 
-If implementing a REST API, document it. List all methods, parameters, and give English description of what they do.
+The `app-routing` module is also able to add directed routes.  So while we are serving a SPA (single page application), you can still enter a different URL to 'navigate' around the application.  <br>
 
-The Views of your app. Typically a webpage includes multitple views. For example, this webpage has a Header, Menu, and Content views (at least).
+For instance, `seating-app.com/` would be our landing page that displays three components.  These three components would be our About Component, Login Component, and Registration Component.  When a user logs in clicking the `Login` button from the Login Component, the route will be changed to `seating-app.com/dashboard=id` which will completely change the view through type script.  The same `index.html` document is still the only thing being served, thus being an SPA, but the routing module is able to create URL paths by adjusting components or views displayed. <br>
 
-The Database schema: set of tables/documents with list of attributes and their types. Describe each table and attribute in English.
-List of common queries you expect will be needed. Do any of then need to join tables?
+#### List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.
+
+Landing Page URL: <br>
+**`seating-app.com/`**
+
+[[/img/landing.jpg|Landing Page]]
+
+Live View URL: <br>
+**`seating-app.com/dashboard=id/liveview`**
+
+[[/img/liveview.jpg|Live View Page]]
+
+Reservations URL: <br>
+**`seating-app.com/dashboard=id/reservations`**
+
+[[/img/reservation.jpg|Reservation Page]]
+
+Store Manager URL: <br>
+**`seating-app.com/dashboard=id/manager`**
+
+[[/img/sm1.jpg|Store Manager Page]]
+[[/img/sm2.jpg|Store Manager 2 Page]]
+
+Floor Plan Editor URL: <br>
+**`seating-app.com/dashboard=id/manager/floorplan`**
+
+[[/img/floorplan.jpg|Floor Plan Page]]
+
+Account Setting Page URL: <br>
+**`seating-app.com/dashboard=id/settings`**
+
+[[/img/account.jpg|Account Page]]
+
+
+#### If implementing a REST API, document it. List all methods, parameters, and give English description of what they do.
+
+
+#### The Views of your app. Typically a webpage includes multitple views. For example, this webpage has a Header, Menu, and Content views (at least).
+Landing Page URL: **`seating-app.com/`** <br>
+Components:
+1. About Component
+2. Login Component
+3. Registration Component
+
+Live View URL: **`seating-app.com/dashboard=id/liveview`** <br>
+Components:
+1. Sidenav Component
+2. Main View Component (Live View of Floor Plan)
+3. Guest Component
+4. Server Component (Not in design*)
+
+Reservations URL: **`seating-app.com/dashboard=id/reservations`** <br>
+Components:
+1. Sidenav Component
+2. Reservation Header Component
+3. Reservation Main Component
+
+Store Manager URL: **`seating-app.com/dashboard=id/manager`** <br>
+Components:
+1. Sidenav Component
+2. Manager Main Component
+3. Add Store Component
+4. Restaurant Tracker Component
+5. Add Host Component
+6. Add Server Component
+
+Floor Plan Editor URL: **`seating-app.com/dashboard=id/manager/floorplan`** <br>
+Components:
+1. Sidenav Component
+2. Floor Plan Header Component
+3. Floor Plan Main Component
+
+Account Setting Page URL: **`seating-app.com/dashboard=id/settings`** <br>
+Components:
+1. Sidenav Component
+2. Profile Settings Component
+3. General Settings Component
+
+#### The Database schema: set of tables/documents with list of attributes and their types. Describe each table and attribute in English.
+
+
+#### List of common queries you expect will be needed. Do any of then need to join tables?
