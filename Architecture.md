@@ -1,3 +1,16 @@
+[Landing Page](#Is-it-a-SPA-or-traditional?-or-mix?-Explain.)
+<br>
+[Live View](#live-view)
+<br>
+[Reservations](#reservations)
+<br>
+[Store Manager](#store-manager)
+<br>
+[Floor Plan Editor](#floor-plan-editor)
+<br>
+[Account Settings](#account-settings)
+
+
 #### Is it a SPA or traditional? or mix? Explain.
 
 Our web application will be a SPA (single page application) because we are using Angular.  Angular loads a single `index.html` file that is then changed using an `app-routing` module.  The `app-routing` module uses type script to change the 'appearance' or view that the user sees.  <br>
