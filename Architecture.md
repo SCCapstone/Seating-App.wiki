@@ -1,4 +1,4 @@
-[Landing Page](#Is-it-a-SPA-or-traditional?-or-mix?-Explain.)
+[Is it a SPA or traditional? or mix? Explain.](#is-it-a-spa-or-traditional?-or-mix?-explain.)
 <br>
 [Live View](#live-view)
 <br>
