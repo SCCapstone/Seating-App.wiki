@@ -86,5 +86,7 @@ Components:
 
 #### The Database schema: set of tables/documents with list of attributes and their types. Describe each table and attribute in English.
 
+[[/img/databasemodels.png|Database Schema]]
+
 
 #### List of common queries you expect will be needed. Do any of then need to join tables?
