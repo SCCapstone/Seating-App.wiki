@@ -42,7 +42,7 @@ Account Setting Page URL: <br>
 
 #### If implementing a REST API, document it. List all methods, parameters, and give English description of what they do.
 
-**>NEEDS TO BE DONE**
+>**NEEDS TO BE DONE**
 
 #### The Views of your app. Typically a webpage includes multitple views. For example, this webpage has a Header, Menu, and Content views (at least).
 Landing Page URL: **`seating-app.com/`** <br>
@@ -91,4 +91,4 @@ Components:
 
 #### List of common queries you expect will be needed. Do any of then need to join tables?
 
-**>NEEDS TO BE DONE**
+>**NEEDS TO BE DONE**
