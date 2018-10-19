@@ -1,15 +1,15 @@
 ### Question Navigation
-[Is it a SPA or traditional? or mix? Explain](#question-1)
+`1`  [Is it a SPA or traditional? or mix? Explain](#question-1)
 <br>
-[List of URLs you will implement](#question-2)
+`2`  [List of URLs you will implement](#question-2)
 <br>
-[Rest API](#question-3)
+`3`  [Rest API](#question-3)
 <br>
-[The Views of your app](#question-4)
+`4`  [The Views of your app](#question-4)
 <br>
-[The Database Schema](#question-5)
+`5`  [The Database Schema](#question-5)
 <br>
-[Common Queries](#question-6)
+`6`  [Common Queries](#question-6)
 
 
 #### Question 1
