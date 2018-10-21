@@ -1,3 +1,6 @@
+**October 21, 2018**
+Set up starting for Milestone 9. 
+
 **October 14, 2018**
 Finished up milestone 3 for personal project/research. Recorded Youtube video and sent to TAs since I made app on my desktop and could not bring over to laptop to show TAs in person.
 
