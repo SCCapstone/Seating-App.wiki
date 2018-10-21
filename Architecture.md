@@ -120,6 +120,9 @@ Components:
 #### Question 6
 #### List of common queries you expect will be needed. Do any of then need to join tables?
 
->**NEEDS TO BE DONE**
+List all reservations at a certain restaurant within a certain date or time.
+Show all servers at a restaurant.
+Sort restaurants by number of reservations over time.
+
 
 [Back to top](#question-navigation)
