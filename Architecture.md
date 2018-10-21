@@ -113,7 +113,7 @@ Components:
 #### Question 5
 #### The Database schema: set of tables/documents with list of attributes and their types. Describe each table and attribute in English.
 
-[[/img/databasemodels.PNG | Database Schema]]
+[[/img/databasemodels_v2.png | Database Schema]]
 
 [Back to top](#question-navigation)
 
