@@ -110,22 +110,36 @@ Angular uses a built in dependency called `HttpClient` which offers a simplified
 > Deletes a host using the host number
 
 `updateHost(hostID: int, *additional information*)` <br>
-> Will allow users to update host information, such a name or email
+> Will allow users to update host information, such as name or email
 
 `getHost(hostID: int)` <br>
 > Gets and returns host information using the hostID
 
 **Server Methods:** <br>
-`addServer()` <br>
-`deleteServer()` <br>
-`updateServer()` <br>
-`getServer()` <br>
+`addServer(serverID: int, storeID: int, serverFirstName: string, serverLastName: string, serverEmail: string, serverPassword: string)` <br>
+> Creates a new server with all the attributes listed above
+
+`deleteServer(serverID: int)` <br>
+> Removes a previously created server based on their ID number
+
+`updateServer(serverID: int, *additional information)` <br>
+> Will allow users to update server information, such as name or email
+
+`getServer(serverID: int)` <br>
+> Gets and returns server information using the serverID
 
 **Table Methods:** <br>
-`addTable()` <br>
-`deleteTable()` <br>
-`updateTable()` <br>
-`getTable()` <br>
+`addTable(tableID: int, storeID: int, tableSize: int)` <br>
+> Creates a new table with all of the above attributes
+
+`deleteTable(tableID: int)` <br>
+> Removes a table based on its ID number
+
+`updateTable(tableID: int, *additional information*)` <br>
+> Allows the user to add or update information to the table
+
+`getTable(tableID: int)` <br>
+> Gets and returns information using the tableID
 
 
 [Back to top](#question-navigation)
