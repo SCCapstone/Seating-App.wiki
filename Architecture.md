@@ -122,7 +122,9 @@ Components:
 
 - List all reservations at a certain restaurant within a certain date or time.
 - Show all servers at a restaurant.
-- Sort restaurants by number of reservations over time.
+- Sort restaurants by number of reservations over time. This will require joining the store and reservation tables
+- View tables at a restaurant that are not currently occupied.
+- view all tables that can seat over x number of guests.
 
 
 [Back to top](#question-navigation)
