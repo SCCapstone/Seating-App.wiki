@@ -65,40 +65,40 @@ Account Setting Page URL: <br>
 Angular uses a built in dependency called `HttpClient` which offers a simplified client HTTP API for Angular applications that rests on the XMLHttpRequest interface exposed by browsers.  Additional benefits of HttpClient include testability features, typed request and response objects, request and response interception, Observable apis, and streamlined error handling.
 
 **User Methods**
-`addUser()`
-`deleteUser()`
-`updateUser()`
-`getUser()`
+`addUser()` <br>
+`deleteUser()` <br>
+`updateUser()` <br>
+`getUser()` <br>
 
 **Store Methods**
-`addStore()`
-`deleteStore()`
-`updateStore()`
-`getStore()`
+`addStore()` <br>
+`deleteStore()` <br>
+`updateStore()` <br>
+`getStore()` <br>
 
 **Reservation Methods**
-`addReservation()`
-`deleteReservation()`
-`updateReservation()`
-`getReservation()`
+`addReservation()` <br>
+`deleteReservation()` <br>
+`updateReservation()` <br>
+`getReservation()` <br>
 
 **Host Methods**
-`addHost()`
-`deleteHost()`
-`updateHost()`
-`getHost()`
+`addHost()` <br>
+`deleteHost()` <br>
+`updateHost()` <br>
+`getHost()` <br>
 
 **Server Methods**
-`addServer()`
-`deleteServer()`
-`updateServer()`
-`getServer()`
+`addServer()` <br>
+`deleteServer()` <br>
+`updateServer()` <br>
+`getServer()` <br>
 
 **Table Methods**
-`addTable()`
-`deleteTable()`
-`updateTable()`
-`getTable()`
+`addTable()` <br>
+`deleteTable()` <br>
+`updateTable()` <br>
+`getTable()` <br>
 
 
 [Back to top](#question-navigation)
