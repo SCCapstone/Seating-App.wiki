@@ -91,7 +91,8 @@ Angular uses a built in dependency called `HttpClient` which offers a simplified
 > Gets a store by ID and returns it's information
 
 **Reservation Methods** <br>
-`addReservation()` <br>
+`addReservation(resID: int, storeID: int, resID: string, resTime: string, resSize: int, resPhoneNum: string)` <br>
+> Creates a new reservation with the following information
 `deleteReservation()` <br>
 `updateReservation()` <br>
 `getReservation()` <br>
