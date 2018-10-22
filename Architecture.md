@@ -88,14 +88,20 @@ Angular uses a built in dependency called `HttpClient` which offers a simplified
 > Will allow the owner to add additional information about a store, or change existing information about a store
 
 `getStore(storeID: int)` <br>
-> Gets a store by ID and returns it's information
+> Gets a store by ID and returns its information
 
 **Reservation Methods** <br>
 `addReservation(resID: int, storeID: int, resID: string, resTime: string, resSize: int, resPhoneNum: string)` <br>
 > Creates a new reservation with the following information
-`deleteReservation()` <br>
-`updateReservation()` <br>
-`getReservation()` <br>
+
+`deleteReservation(resID: int)` <br>
+> Deletes a reservation using the reservation number.
+
+`updateReservation(resID: int, *additional information*)` <br>
+> Will allow users to update reservation information, such as time or size.
+
+`getReservation(resID: int)` <br>
+> gets a reservation by ID and return its information
 
 **Host Methods:** <br>
 `addHost()` <br>
