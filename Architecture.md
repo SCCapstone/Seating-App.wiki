@@ -164,11 +164,11 @@ Components:
 #### Question 6
 #### List of common queries you expect will be needed. Do any of then need to join tables?
 
-- Show store information from user id.
+- Show store information from user id. This will require joining the store and user relations.
 - List all reservations at a certain restaurant within a certain date or time.
 - Show all servers at a restaurant.
-- Sort restaurants by number of reservations over time.
+- Sort restaurants by number of reservations over time. This will require joining the store and reservation relations.
 - View tables at a restaurant that are not currently occupied.
-- view all tables that can seat over x number of guests.
+- view all tables at a restaurant that can seat over x number of guests.
 
 [Back to top](#question-navigation)
