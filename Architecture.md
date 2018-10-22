@@ -126,5 +126,4 @@ Components:
 - View tables at a restaurant that are not currently occupied.
 - view all tables that can seat over x number of guests.
 
-
 [Back to top](#question-navigation)
