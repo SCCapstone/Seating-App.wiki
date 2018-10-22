@@ -104,10 +104,16 @@ Angular uses a built in dependency called `HttpClient` which offers a simplified
 > gets a reservation by ID and return its information
 
 **Host Methods:** <br>
-`addHost()` <br>
-`deleteHost()` <br>
-`updateHost()` <br>
-`getHost()` <br>
+`addHost(hostID: int, storeID: int, hostFirstName: string, hostLastName: string, hostEmail: string, hostPassword: string)` <br>
+> Creates a new host with the above information
+`deleteHost(hostID: int)` <br>
+> Deletes a host using the host number
+
+`updateHost(hostID: int, *additional information*)` <br>
+> Will allow users to update host information, such a name or email
+
+`getHost(hostID: int)` <br>
+> Gets and returns host information using the hostID
 
 **Server Methods:** <br>
 `addServer()` <br>
