@@ -78,7 +78,7 @@ Angular uses a built in dependency called `HttpClient` which offers a simplified
 > Will fetch user information based on the user's id
 
 **Store Methods:** <br>
-`addStore()` <br>
+`addStore(storeID: int, storeName: string, storeOwner: int)` <br>
 `deleteStore()` <br>
 `updateStore()` <br>
 `getStore()` <br>
