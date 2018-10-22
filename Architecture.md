@@ -66,9 +66,9 @@ Angular uses a built in dependency called `HttpClient` which offers a simplified
 
 **User Methods** <br>
 `addUser(id: int, firstName: string, lastName: string, email: string, password: string)` <br>
-> Creates a new user with the following information
+> Creates a new user with the following information <br>
 `deleteUser(email: string, password: string)` <br>
-> Deletes a user with the following information
+> Deletes a user with the following information <br>
 `updateUser()` <br>
 `getUser()` <br>
 
