@@ -71,8 +71,11 @@ Angular uses a built in dependency called `HttpClient` which offers a simplified
 `deleteUser(email: string, password: string)` <br>
 > Deletes a user with the following information
 
-`updateUser()` <br>
-`getUser()` <br>
+`updateUser(id: int, *additional information*)` <br>
+> Will allow users to add additional information to their user profile that could help us with some functional utilities, or change basic information
+
+`getUser(id: int)` <br>
+> Will fetch user information based on the user's id
 
 **Store Methods** <br>
 `addStore()` <br>
