@@ -8,8 +8,8 @@
 
 9/23/18 - 9/30/18 - Worked with teammates to complete our detailed design. I primarily worked on the live map view and floorplan editor.
 
-10/1/18 - 10/7/18
-Attempted to find information on meteor, but was largely unsuccessful. Decided with group to use a MEAN stack instead. Watched mean stack tutorials
+10/1/18 - 10/7/18 - Attempted to find information on meteor, but was largely unsuccessful. Decided with group to use a MEAN stack instead. Watched mean stack tutorials
 
-10/8/18 - 10/14/18
-Finished following tutorial and building basic MEAN stack app. My personal repo can be found at `https://github.com/SCCapstone/m3-DaltonRothenberger`
+10/8/18 - 10/14/18 - Finished following tutorial and building basic MEAN stack app. My personal repo can be found at `https://github.com/SCCapstone/m3-DaltonRothenberger`
+
+10/15/18 - 10/21/18 - Worked with group on basic database structure, came up with some possible queries.
