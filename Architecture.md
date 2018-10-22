@@ -64,23 +64,41 @@ Account Setting Page URL: <br>
 
 Angular uses a built in dependency called `HttpClient` which offers a simplified client HTTP API for Angular applications that rests on the XMLHttpRequest interface exposed by browsers.  Additional benefits of HttpClient include testability features, typed request and response objects, request and response interception, Observable apis, and streamlined error handling.
 
-**Users**
+**User Methods**
+`addUser()`
+`deleteUser()`
+`updateUser()`
+`getUser()`
 
+**Store Methods**
+`addStore()`
+`deleteStore()`
+`updateStore()`
+`getStore()`
 
-**Stores**
+**Reservation Methods**
+`addReservation()`
+`deleteReservation()`
+`updateReservation()`
+`getReservation()`
 
+**Host Methods**
+`addHost()`
+`deleteHost()`
+`updateHost()`
+`getHost()`
 
-**Reservations**
+**Server Methods**
+`addServer()`
+`deleteServer()`
+`updateServer()`
+`getServer()`
 
-
-**Hosts**
-
-
-**Servers**
-
-
-**Tables**
-
+**Table Methods**
+`addTable()`
+`deleteTable()`
+`updateTable()`
+`getTable()`
 
 
 [Back to top](#question-navigation)
