@@ -170,4 +170,5 @@ Components:
 - Sort restaurants by number of reservations over time.
 - View tables at a restaurant that are not currently occupied.
 - view all tables that can seat over x number of guests.
+<br>
 [Back to top](#question-navigation)
