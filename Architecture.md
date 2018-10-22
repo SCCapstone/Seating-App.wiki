@@ -62,9 +62,7 @@ Account Setting Page URL: <br>
 #### Question 3
 #### If implementing a REST API, document it. List all methods, parameters, and give English description of what they do.
 
-Test
-
->**NEEDS TO BE DONE**
+Angular uses a built in dependency called `HttpClient` which offers a simplified client HTTP API for Angular applications that rests on the XMLHttpRequest interface exposed by browsers. Additional benefits of HttpClient include testability features, typed request and response objects, request and response interception, Observable apis, and streamlined error handling.
 
 [Back to top](#question-navigation)
 
