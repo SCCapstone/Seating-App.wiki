@@ -64,7 +64,7 @@ Account Setting Page URL: <br>
 
 Angular uses a built in dependency called `HttpClient` which offers a simplified client HTTP API for Angular applications that rests on the XMLHttpRequest interface exposed by browsers.  Additional benefits of HttpClient include testability features, typed request and response objects, request and response interception, Observable apis, and streamlined error handling.
 
-**User Methods** <br>
+**User Methods:** <br>
 `addUser(id: int, firstName: string, lastName: string, email: string, password: string)` <br>
 > Creates a new user with the following information
 
@@ -77,7 +77,7 @@ Angular uses a built in dependency called `HttpClient` which offers a simplified
 `getUser(id: int)` <br>
 > Will fetch user information based on the user's id
 
-**Store Methods** <br>
+**Store Methods:** <br>
 `addStore()` <br>
 `deleteStore()` <br>
 `updateStore()` <br>
@@ -89,19 +89,19 @@ Angular uses a built in dependency called `HttpClient` which offers a simplified
 `updateReservation()` <br>
 `getReservation()` <br>
 
-**Host Methods** <br>
+**Host Methods:** <br>
 `addHost()` <br>
 `deleteHost()` <br>
 `updateHost()` <br>
 `getHost()` <br>
 
-**Server Methods** <br>
+**Server Methods:** <br>
 `addServer()` <br>
 `deleteServer()` <br>
 `updateServer()` <br>
 `getServer()` <br>
 
-**Table Methods** <br>
+**Table Methods:** <br>
 `addTable()` <br>
 `deleteTable()` <br>
 `updateTable()` <br>
@@ -164,9 +164,9 @@ Components:
 #### Question 6
 #### List of common queries you expect will be needed. Do any of then need to join tables?
 
-List all reservations at a certain restaurant within a certain date or time.
-Show all servers at a restaurant.
-Sort restaurants by number of reservations over time.
-
+Show store information from user id. <br>
+List all reservations at a certain restaurant within a certain date or time. <br>
+Show all servers at a restaurant. <br>
+Sort restaurants by number of reservations over time. <br>
 
 [Back to top](#question-navigation)
