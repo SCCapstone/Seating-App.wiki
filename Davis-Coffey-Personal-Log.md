@@ -12,3 +12,5 @@
 
 10/14/2018 - Worked on building simple app using MEAN stack for M3. Followed a tutorial. Link to repo -> https://github.com/SCCapstone/m3-DavisCoffey199
 
+10/21/2018 - Discussed architecture and database schema with team. Watched lecture videos
+
