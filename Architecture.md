@@ -79,9 +79,16 @@ Angular uses a built in dependency called `HttpClient` which offers a simplified
 
 **Store Methods:** <br>
 `addStore(storeID: int, storeName: string, storeOwner: int)` <br>
-`deleteStore()` <br>
-`updateStore()` <br>
-`getStore()` <br>
+> Creates a new store with the following information
+
+`deleteStore(storeID: int, storeOwner:int)` <br>
+> Deletes a store, only if the store owner is trying to delete it
+
+`updateStore(storeID: int, *additional information*)` <br>
+> Will allow the owner to add additional information about a store, or change existing information about a store
+
+`getStore(storeID: int)` <br>
+> Gets a store by ID and returns it's information
 
 **Reservation Methods** <br>
 `addReservation()` <br>
