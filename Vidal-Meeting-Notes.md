@@ -16,6 +16,8 @@ POC Issues are approved:
 
 Read [npm Documentation](https://docs.npmjs.com/)
 
+[Angular Material](https://material.angular.io/)
+
 For next meeting:
 - start coding
 - demo
