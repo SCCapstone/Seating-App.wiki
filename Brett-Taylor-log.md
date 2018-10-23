@@ -19,3 +19,6 @@ Downloaded angular and started the tutorial. Prepared to create and finish the r
 **OCTOBER 14TH**
 Completed MEAN stack tutorial that Dr. Vidal said would suffice for the individual Milestone 3, found here: https://github.com/SCCapstone/m3-bhtaylor41
 Read over Requirements. 
+
+**OCTOBER 21ST - written on 23rd due to GitHub error on the 21st**
+Prepared for individual milestone 9, Source Control. Watched the github and git lecture videos. Prepared for Tuesday's meeting with Vidal. 
