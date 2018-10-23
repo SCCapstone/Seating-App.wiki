@@ -1,3 +1,22 @@
+### Oct 23, 2018
+Did not attend:
+- Davis Coffey [@DavisCoffey199](https://github.com/DavisCoffey199)
+
+POC Issues are approved:
+
+[#20 draw objects on canvas](../issues/20)  
+[#19 Implement Canvas object](../issues/19)  
+[#16 Remove reservations](../issues/16)  
+[#15 Edit reservations](../issues/15)  
+[#13 Add reservations](../issues/13)  
+[#12 Display reservation details](../issues/12)  
+[#11 Add login functionality](../issues/11)  
+[#10 Deploy to web](../issues/10)  
+
+For next meeting:
+- start coding
+- demo
+
 ### Oct 9, 2018
 
 Will be using MEAN. Will be deploying to AWS.
