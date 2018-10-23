@@ -13,6 +13,9 @@ POC Issues are approved:
 [#11 Add login functionality](../issues/11)  
 [#10 Deploy to web](../issues/10)  
 
+
+Read [npm Documentation](https://docs.npmjs.com/)
+
 For next meeting:
 - start coding
 - demo
