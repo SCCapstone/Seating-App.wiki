@@ -1,3 +1,9 @@
+**October 24, 2018**
+Pushed, pulled, merged, etc to complete the milestone. Still need to run it on my laptop and build there instead of my desktop computer.
+
+**October 23, 2018**
+Meeting with Vidal to go over expectations for rest of semester and proof of concept. 
+
 **October 21, 2018**
 Set up starting for Milestone 9. 
 
