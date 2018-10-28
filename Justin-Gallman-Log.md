@@ -1,3 +1,6 @@
+**October 28, 2018**
+Closed out issues. Created issue for M10. Ran files on laptop even though I will promarily be using desktop.
+
 **October 24, 2018**
 Pushed, pulled, merged, etc to complete the milestone. Still need to run it on my laptop and build there instead of my desktop computer.
 
