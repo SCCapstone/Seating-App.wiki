@@ -22,3 +22,6 @@ Read over Requirements.
 
 **OCTOBER 21ST - written on 23rd due to GitHub error on the 21st**
 Prepared for individual milestone 9, Source Control. Watched the github and git lecture videos. Prepared for Tuesday's meeting with Vidal. 
+
+**OCTOBER 28th**
+Completed the milestone 9: Source Control. Met with the team and Dr. Vidal about the next coming weeks. Ready to start coding for our application
