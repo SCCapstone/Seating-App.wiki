@@ -14,3 +14,5 @@
 
 10/21/2018 - Discussed architecture and database schema with team. Watched lecture videos
 
+10/28/2018 - Integrated git with Visual Studio Code on my laptop. Completed Source Control milestone. 
+
