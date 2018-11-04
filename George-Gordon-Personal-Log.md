@@ -1,3 +1,6 @@
+## November 4, 2018
+Nothing, studying for three midterms this upcoming week.
+
 ## October 28, 2018
 Created a new branch called ggordon and merged it with our master branch.  Also solved a merge conflict.  Worked on getting a user login and registration set up.
 
