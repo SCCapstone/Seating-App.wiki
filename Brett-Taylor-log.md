@@ -25,3 +25,5 @@ Prepared for individual milestone 9, Source Control. Watched the github and git 
 
 **OCTOBER 28th**
 Completed the milestone 9: Source Control. Met with the team and Dr. Vidal about the next coming weeks. Ready to start coding for our application
+**NOVEMBER 4TH**
+Discussed with team how we should assign tasks to individuals. Prepared for meeting with Dr. Vidal
