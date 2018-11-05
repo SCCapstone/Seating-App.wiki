@@ -1,3 +1,6 @@
+**November 4, 2018**
+Nothing
+
 **October 28, 2018**
 Closed out issues. Created issue for M10. Ran files on laptop even though I will promarily be using desktop.
 
