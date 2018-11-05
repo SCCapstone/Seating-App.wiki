@@ -16,3 +16,5 @@
 
 10/28/2018 - Integrated git with Visual Studio Code on my laptop. Completed Source Control milestone. 
 
+11/4/2018 - Nothing
+
