@@ -15,3 +15,5 @@
 10/15/18 - 10/21/18 - Worked with group on basic database structure and came up with some possible queries.
 
 10/22/18 - 10/28/18 - Learned how to create branches on github, ensured I was able to push and pull from our repo.
+
+10/29/18 - 11/4/18 - Spent time reading angular documentation.
