@@ -1,3 +1,9 @@
+### Nov 6, 2018
+No meeting as USC is closed for voting day.
+
+Repo seems in order. I could contact [deployed site](http://ec2-34-229-41-198.compute-1.amazonaws.com/) so will have to wait till next meeting for a demo and progress report.
+
+
 ### Oct 23, 2018
 Did not attend:
 - Davis Coffey [@DavisCoffey199](https://github.com/DavisCoffey199)
