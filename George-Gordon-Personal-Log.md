@@ -1,3 +1,6 @@
+## November 11, 2018
+Working on building front end and back end of user login and registration.
+
 ## November 4, 2018
 Nothing, studying for three midterms this upcoming week.
 
