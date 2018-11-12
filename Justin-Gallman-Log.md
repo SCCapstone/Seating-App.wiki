@@ -1,3 +1,9 @@
+**November 11, 2018**
+More team discussion about scheduling and how to divide up the work for the next milestone.
+
+**November 5, 2018**
+Met with team to plan out next steps for the proof of concept deadline. Decided how we will go forward after getting the login/account registration functionality finished first for the application.
+
 **November 4, 2018**
 Nothing
 
