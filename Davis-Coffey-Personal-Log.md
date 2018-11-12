@@ -18,3 +18,5 @@
 
 11/4/2018 - Nothing
 
+11/11/2018 - Discussed which features to begin implementing with team. Focusing on setting up login screen since it is the highest priority. 
+
