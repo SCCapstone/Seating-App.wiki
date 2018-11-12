@@ -17,3 +17,5 @@
 10/22/18 - 10/28/18 - Learned how to create branches on github, ensured I was able to push and pull from our repo.
 
 10/29/18 - 11/4/18 - Spent time reading angular documentation.
+
+11/5/18 - 11/11/18 - Made some very minor changes to code. Was not able to focus extensively on project due to other classes.
