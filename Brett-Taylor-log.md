@@ -29,3 +29,5 @@ Completed the milestone 9: Source Control. Met with the team and Dr. Vidal about
 Discussed with team how we should assign tasks to individuals. Prepared for meeting with Dr. Vidal
 **NOVEMBER 11th**
 Met with teammates on Monday (the 5th) to discuss future roles and tasks for the coming deadline. Did not have a meeting with Dr. Vidal because of Election day. Did not code.
+**NOVEMBER 18th**
+Continued communication with my teammates. Discussed the code that needed to be developed and in what order. I added branch 'test' to fix the merge commit that I was assigned. 
