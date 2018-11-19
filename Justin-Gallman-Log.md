@@ -1,3 +1,6 @@
+**November 18, 2018**
+Nothing 
+
 **November 11, 2018**
 More team discussion about scheduling and how to divide up the work for the next milestone.
 
