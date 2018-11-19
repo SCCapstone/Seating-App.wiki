@@ -19,3 +19,5 @@
 10/29/18 - 11/4/18 - Spent time reading angular documentation.
 
 11/5/18 - 11/11/18 - Made some very minor changes to code. Was not able to focus extensively on project due to other classes.
+
+11/12/18 - 11/18/18 - Added file uploading to app.
