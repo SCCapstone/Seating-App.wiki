@@ -1,3 +1,6 @@
+## November 18, 2018
+Setting up user login and registration.  It will have a very basic design just to be a placeholder for how we implement it later on.  Mainly focused on learning and building the back end.
+
 ## November 11, 2018
 Working on building front end and back end of user login and registration.
 
