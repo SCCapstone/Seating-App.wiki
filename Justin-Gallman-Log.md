@@ -1,4 +1,10 @@
-**November 18, 2018**
+**November 26, 2018**
+Logo work and working towards proof of concept milestone
+
+**November 25, 2018**
+Team discussion on login and registration pages. 
+
+**Week Prior to November 18, 2018**
 Nothing 
 
 **November 11, 2018**
