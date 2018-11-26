@@ -21,3 +21,5 @@
 11/5/18 - 11/11/18 - Made some very minor changes to code. Was not able to focus extensively on project due to other classes.
 
 11/12/18 - 11/18/18 - Added file uploading to app.
+
+11/19/18 - 11/25/18 - Nothing
