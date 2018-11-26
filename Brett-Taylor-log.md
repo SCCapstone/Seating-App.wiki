@@ -34,3 +34,6 @@ Met with teammates on Monday (the 5th) to discuss future roles and tasks for the
 
 **NOVEMBER 18th**
 Continued communication with my teammates. Discussed the code that needed to be developed and in what order. I added branch 'test' to fix the merge commit that I was assigned. 
+
+**NOVEMBER 25th**
+Ate turkey and more with my family. Kept up with the team's groupchat and preparing to code.
