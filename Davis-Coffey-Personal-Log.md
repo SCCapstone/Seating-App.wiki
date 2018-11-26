@@ -22,3 +22,4 @@
 
 11/18/2018 - Added pagination functionality to the app. 
 
+11/25/2018 - Studied angular and js, specifically in regards to error handling. Reviewed different Git commands. 
