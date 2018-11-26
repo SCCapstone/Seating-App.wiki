@@ -1,4 +1,4 @@
-#November 26, 2018 (51 minutes late)
+## November 26, 2018 (51 minutes late)
 Finished setting up the user login and registration on both the api and database side.  Added a simple side navbar, along with correct routing to the child components (or views such as live view, reservations, account, etc).
 
 ## November 18, 2018
