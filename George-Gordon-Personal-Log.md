@@ -1,3 +1,6 @@
+#November 26, 2018 (51 minutes late)
+Finished setting up the user login and registration on both the api and database side.  Added a simple side navbar, along with correct routing to the child components (or views such as live view, reservations, account, etc).
+
 ## November 18, 2018
 Setting up user login and registration.  It will have a very basic design just to be a placeholder for how we implement it later on.  Mainly focused on learning and building the back end.
 
