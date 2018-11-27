@@ -1,3 +1,14 @@
+### Nov 27, 2018
+Did not attend:
+- Justin Gallman [@kingluvely](https://github.com/kingluvely)
+- Dalton Rothenberger [@daltonrothenberger](https://github.com/daltonrothenberger)
+
+Demo: Landing page with login and registration.  Dashboard view with menu on the left that works, shows empty pages. 
+
+No deployment. 
+
+
+
 ### Nov 6, 2018
 No meeting as USC is closed for voting day.
 
