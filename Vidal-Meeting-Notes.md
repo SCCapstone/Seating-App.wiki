@@ -7,7 +7,7 @@ Demo: Landing page with login and registration.  Dashboard view with menu on the
 
 No deployment. 
 
-
+There are still several big Issues left to implement: canvas, deployment, saving to database. Team is running a bit behind.
 
 ### Nov 6, 2018
 No meeting as USC is closed for voting day.
