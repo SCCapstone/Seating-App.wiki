@@ -1,3 +1,6 @@
+## December 2, 2018
+Finished reservations back end and front end.  Currently very basic, needs styling adjustments to create a better interactive UI.  Also need to work on error and success notifications.  Did some research into canvas utilities, and believe fabic.js is gonna be our best option to making, saving, and re-displaying floor plans.
+
 ## November 26, 2018 (51 minutes late)
 Finished setting up the user login and registration on both the api and database side.  Added a simple side navbar, along with correct routing to the child components (or views such as live view, reservations, account, etc).
 
