@@ -1,3 +1,9 @@
+**December 2, 2018**
+Merging/cloning to make sure own repositories are matched before pushing changes to master. Still working on time to present that works for entire group.
+
+**November 28, 2018**
+Working on own repository to help with program. Team trying to pick presentation time that works for everyone.
+
 **November 26, 2018**
 Logo work and working towards proof of concept milestone
 
