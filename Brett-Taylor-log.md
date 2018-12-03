@@ -23,17 +23,20 @@ Read over Requirements.
 **OCTOBER 21ST - written on 23rd due to GitHub error on the 21st**
 Prepared for individual milestone 9, Source Control. Watched the github and git lecture videos. Prepared for Tuesday's meeting with Vidal. 
 
-**OCTOBER 28th**
+**OCTOBER 28TH**
 Completed the milestone 9: Source Control. Met with the team and Dr. Vidal about the next coming weeks. Ready to start coding for our application
 
 **NOVEMBER 4TH**
 Discussed with team how we should assign tasks to individuals. Prepared for meeting with Dr. Vidal
 
-**NOVEMBER 11th**
+**NOVEMBER 11TH**
 Met with teammates on Monday (the 5th) to discuss future roles and tasks for the coming deadline. Did not have a meeting with Dr. Vidal because of Election day. Did not code.
 
-**NOVEMBER 18th**
+**NOVEMBER 18TH**
 Continued communication with my teammates. Discussed the code that needed to be developed and in what order. I added branch 'test' to fix the merge commit that I was assigned. 
 
-**NOVEMBER 25th**
+**NOVEMBER 25TH**
 Ate turkey and more with my family. Kept up with the team's groupchat and preparing to code.
+
+**DECEMBER 2ND**
+Still haven't made any major contributions to the code. Have done some research on error handling, including watching the video posted by Vidal. Plan on taking off work next week to code some error handling and help with the canvas in any way I can. Already started working on the presentation slides, however. Continuing to communicate with the team and we fully intend on having the POC done by Friday, the 7th!
