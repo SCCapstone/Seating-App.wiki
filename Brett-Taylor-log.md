@@ -39,4 +39,4 @@ Continued communication with my teammates. Discussed the code that needed to be 
 Ate turkey and more with my family. Kept up with the team's groupchat and preparing to code.
 
 **DECEMBER 2ND**
-Still haven't made any major contributions to the code. Have done some research on error handling, including watching the video posted by Vidal. Plan on taking off work next week to code some error handling and help with the canvas in any way I can. Already started working on the presentation slides, however. Continuing to communicate with the team and we fully intend on having the POC done by Friday, the 7th!
+Still haven't made any major contributions to the code. Have done some research on error handling, including the video posted by Vidal. Plan on taking off work next week to code some error handling and help with the canvas in any way I can. Already started working on the presentation slides, however. Continuing to communicate with the team and we fully intend on having the POC done by Friday, the 7th!
