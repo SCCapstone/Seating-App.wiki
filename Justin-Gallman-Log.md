@@ -1,3 +1,6 @@
+**December 3, 2018**
+Met with team to go over some preparations for the POC deadline and presentation.
+
 **December 2, 2018**
 Merging/cloning to make sure own repositories are matched before pushing changes to master. Still working on time to present that works for entire group. Also edited reservations to require number for phone number rather than string and started canvas 
 
