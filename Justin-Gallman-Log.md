@@ -1,3 +1,9 @@
+*Demeber 7, 2018*
+Made poc release and presentation in storey 1400
+
+**December 4, 2018**
+Worked on reservations page and minor edits. 
+
 **December 3, 2018**
 Met with team to go over some preparations for the POC deadline and presentation.
 
