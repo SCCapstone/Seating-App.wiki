@@ -1,3 +1,6 @@
+**December 8, 2018** 
+Completed team evaluations
+
 **Demeber 7, 2018**
 Made poc release and presentation in storey 1400
 
