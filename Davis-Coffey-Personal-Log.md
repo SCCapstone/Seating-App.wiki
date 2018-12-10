@@ -25,3 +25,5 @@
 11/25/2018 - Studied angular and js, specifically in regards to error handling. Reviewed different Git commands. 
 
 12/2/2018 - Created dcoffey branch. Worked to fix github issues. Fixed error with installing dependencies on my laptop. 
+
+12/9/2018 - Added a lot of functionality to the live view screen. Ability to delete objects from canvas, lock objects, and also merge circles/squares with a textbox that contains the party size or table number. Changed cosmetic things like delete button color. Presented with the team on Friday and spoke about the upcoming features.  
