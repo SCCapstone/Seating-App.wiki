@@ -1,3 +1,7 @@
+**January 18, 2019**
+Met with team to find meeting time that works to meet with Vidal. 
+
+----
 **December 8, 2018** 
 Completed team evaluations
 
