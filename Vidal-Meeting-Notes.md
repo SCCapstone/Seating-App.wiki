@@ -1,3 +1,12 @@
+### Jan 23, 2019
+
+
+Read [angular testing](https://angular.io/guide/testing).
+
+For next meeting:
+- Add Beta features to Issues
+- demo
+
 ### Nov 27, 2018
 Did not attend:
 - Justin Gallman [@kingluvely](https://github.com/kingluvely)
