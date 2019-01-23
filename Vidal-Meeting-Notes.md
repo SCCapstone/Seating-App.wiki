@@ -1,7 +1,7 @@
 ### Jan 23, 2019
 
 
-Read [angular testing](https://angular.io/guide/testing).
+Read [angular testing](https://angular.io/guide/testing). I note that they use [Jasmine](https://jasmine.github.io/) and [Karma](https://karma-runner.github.io/latest/index.html). You will have to read their documentation in order to write your own tests.
 
 For next meeting:
 - Add Beta features to Issues
