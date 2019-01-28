@@ -1,3 +1,9 @@
+**January 28, 2019**
+Met with team to assign roles so we have even code contributions.
+
+**January 23, 2019**
+Meeting with Vidal to go over testing milestone. 
+
 **January 18, 2019**
 Met with team to find meeting time that works to meet with Vidal. 
 
