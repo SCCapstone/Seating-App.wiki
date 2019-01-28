@@ -40,3 +40,7 @@ Ate turkey and more with my family. Kept up with the team's groupchat and prepar
 
 **DECEMBER 2ND**
 Still haven't made any major contributions to the code. Have done some research on error handling, including the video posted by Dr. Vidal. Plan on taking off work next week to code some error handling and help with the canvas in any way I can. Already started working on the presentation slides, however. Continuing to communicate with the team and we fully intend on having the POC done by Friday, the 7th!
+
+----------------------------------------------492----------------------------------------------------------------------
+**JANUARY 27TH**
+Began researching Angular testing from the angular website. Agreed to meet up with team during the week to ensure the completion of Milestone 12.
