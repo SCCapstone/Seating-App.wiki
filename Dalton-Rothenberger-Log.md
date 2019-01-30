@@ -26,5 +26,11 @@
 
 11/26/18 - 12/2/18 - Added some content to the manager page, and merged the ggordon branch into master. Additionally resolved an issue with package.json and package-lock.json files
 
+**Winter Break**
+
+I did not do any work related to the project over winter break
+
 **Spring Semester**
+1/14/19 - 1/20/19 - Nothing
+
 1/21/19 - 1/27/19 - Met with group to discuss plan for semester
