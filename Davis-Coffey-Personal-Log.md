@@ -27,3 +27,5 @@
 12/2/2018 - Created dcoffey branch. Worked to fix github issues. Fixed error with installing dependencies on my laptop. 
 
 12/9/2018 - Added a lot of functionality to the live view screen. Ability to delete objects from canvas, lock objects, and also merge circles/squares with a textbox that contains the party size or table number. Changed cosmetic things like delete button color. Presented with the team on Friday and spoke about the upcoming features.  
+
+1/31/2019 - Met with team a couple days ago and discussed roles and our plan going forward. I will be working on the store manager page and all that it entails. 
