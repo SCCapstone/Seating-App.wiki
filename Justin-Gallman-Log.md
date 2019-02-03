@@ -1,3 +1,6 @@
+**February 3, 2019**
+Ran unit and behaviorial tests on program to ensure they worked. Worked out bugs that are a part of testing. 
+
 **January 28, 2019**
 Met with team to assign roles so we have even code contributions.
 
