@@ -31,6 +31,9 @@
 I did not do any work related to the project over winter break
 
 **Spring Semester**
+
 1/14/19 - 1/20/19 - Nothing
 
 1/21/19 - 1/27/19 - Met with group to discuss plan for semester
+
+1/28/19 - 2/3/19 - Researched Fabric.js. Didn't do much for testing, but helped with some errors that were appearing on one PC.
