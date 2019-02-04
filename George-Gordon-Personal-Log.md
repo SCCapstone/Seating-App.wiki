@@ -1,3 +1,6 @@
+## February 3, 2019
+Worked on a few behavioral tests using Selenium.  Figured out how to run the selenium testing through the command line using some tools like selenium side runner and chrome driver.  Fixed some other unit testing issues related with jasmine and karma.  Also fixed old dependencies.
+
 ## January 27, 2019
 Looked into angular documentation about testing.
 
