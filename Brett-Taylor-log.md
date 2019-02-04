@@ -44,3 +44,6 @@ Still haven't made any major contributions to the code. Have done some research 
 ----------------------------------------------492------------------------------------------------------------
 **JANUARY 27TH**
 Began researching Angular testing from the angular website. Agreed to meet up with team during the week to ensure the completion of Milestone 12.
+
+**FEBRUARY 3RD**
+Pulled newest version of code and ensured a unit test (with Karma and Jasmine) would pass on our app component. Pushed to my own branch and master. Preparing to write more tests and the beta release.
