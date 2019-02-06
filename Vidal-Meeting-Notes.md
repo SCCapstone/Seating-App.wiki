@@ -1,3 +1,15 @@
+### Feb 6, 2019
+- Brett Taylor [@bhtaylor41](https://github.com/bhtaylor41)
+
+No demo.
+
+Add more details to Issues.
+
+Add Issue for 2 types of accounts: Manager and Hosts.
+
+For next meeting:
+- demo
+
 ### Jan 23, 2019
 
 
