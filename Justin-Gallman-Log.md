@@ -1,5 +1,5 @@
 **February 10, 2019**
-Worked on commenting our code and the my account page.
+Worked on commenting our code, creating better issues, and the my account page.
 
 **February  6, 2019**
 Meeting with Vidal to go over updates and steps for beta milestone.
