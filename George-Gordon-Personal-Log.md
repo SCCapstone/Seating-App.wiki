@@ -1,3 +1,6 @@
+## February 10, 2019
+Fixed testing related issues. Starting looking into different options as far as saving our canvas and how to work with the objects in the framework.  Also starting to build out more site content.
+
 ## February 3, 2019
 Worked on a few behavioral tests using Selenium.  Figured out how to run the selenium testing through the command line using some tools like selenium side runner and chrome driver.  Fixed some other unit testing issues related with jasmine and karma.  Also fixed old dependencies.
 
