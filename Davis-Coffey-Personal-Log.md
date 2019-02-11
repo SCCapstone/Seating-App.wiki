@@ -31,3 +31,5 @@
 1/31/2019 - Met with team a couple days ago and discussed roles and our plan going forward. I will be working on the store manager page and all that it entails. 
 
 2/3/2019 - Worked with team to help implement behavioral and unit testing. 
+
+2/10/2019 - Started working on Store Manager part of app. Looked into different ways of styling the page and which other features of the app should be accessible through this page. 
