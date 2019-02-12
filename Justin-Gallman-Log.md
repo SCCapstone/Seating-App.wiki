@@ -1,3 +1,6 @@
+**February 11, 2019**
+Worked on the my accounts page, and commenting some code. 
+
 **February 10, 2019**
 Worked on commenting our code, creating better issues, and the my account page.
 
