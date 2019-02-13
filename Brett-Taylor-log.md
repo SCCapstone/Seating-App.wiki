@@ -47,3 +47,6 @@ Began researching Angular testing from the angular website. Agreed to meet up wi
 
 **FEBRUARY 3RD**
 Pulled newest version of code and ensured a unit test (with Karma and Jasmine) would pass on our app component. Pushed to my own branch and master. Preparing to write more tests and the beta release.
+
+**FEBRUARY 10TH** 
+Writing this on the 13th as I forgot to write the log on Sunday. Pulled newest version of master and met with teammates about the rest of the milestones.
