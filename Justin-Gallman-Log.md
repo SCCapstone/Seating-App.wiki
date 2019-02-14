@@ -1,3 +1,9 @@
+**February 14, 2019**
+Worked on accounts page more. Ran into some bugs and worked with team to solve in order to continue testing.
+
+**February 13, 2019**
+Met with team to go over roles and tasks for beta milestone.
+
 **February 11, 2019**
 Worked on the my accounts page, and commenting some code. 
 
