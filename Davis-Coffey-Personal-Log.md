@@ -33,3 +33,5 @@
 2/3/2019 - Worked with team to help implement behavioral and unit testing. 
 
 2/10/2019 - Started working on Store Manager part of app. Looked into different ways of styling the page and which other features of the app should be accessible through this page. 
+
+2/17/2019 - Added forms and styling to add-store, add-server, add-host html files. Working on adding functionality to the buttons and saving the information placed in the forms. 
