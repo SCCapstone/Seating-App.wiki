@@ -1,3 +1,6 @@
+**February 19, 2019**
+Worked a bit on accounts class using models from stores in manager panes. 
+
 **February 14, 2019**
 Worked on accounts page more. Ran into some bugs and worked with team to solve in order to continue testing.
 
