@@ -1,3 +1,6 @@
+**February 20, 2019**
+Meeting with Vidal. Working with Brett to help implement crud for accounts settings page.
+
 **February 19, 2019**
 Worked a bit on accounts class using models from stores in manager panes. 
 
