@@ -50,3 +50,6 @@ Pulled newest version of code and ensured a unit test (with Karma and Jasmine) w
 
 **FEBRUARY 10TH** 
 Writing this on the 13th as I forgot to write the log on Sunday. Pulled newest version of master and met with teammates about the rest of the milestones.
+
+**FEBRUARY 17TH**
+Met with team after classes in the Capstone lab to discuss current work and milestones for the beta. Also went over demo for meeting on Wednesday. Non related, suffered a minor motorcycle crash on Saturday the 16th; some bruising and a broken clutch lever. 
