@@ -12,7 +12,7 @@ For beta Release:
 - can use app to keep track of customers who are in the restaurant: in-out 
 
 TODO:
-- [ ] Add beta Issues and @josemvidal
+- [ ] Add beta Issues and @josemvidal me.
 
 
 ### Feb 6, 2019
