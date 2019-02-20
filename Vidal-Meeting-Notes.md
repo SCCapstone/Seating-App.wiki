@@ -1,3 +1,20 @@
+### Feb 20, 2019
+
+Demo:
+- Floor table graphic can be viewed and edited and save/load.
+
+
+For beta Release: 
+
+- User login/logout
+- CRUD floorplans, with canvas
+- can create a store, assign floorplans to it, and servers
+- can use app to keep track of customers who are in the restaurant: in-out 
+
+TODO:
+- [ ] Add beta Issues and @josemvidal
+
+
 ### Feb 6, 2019
 - Brett Taylor [@bhtaylor41](https://github.com/bhtaylor41)
 
