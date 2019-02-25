@@ -35,3 +35,5 @@
 2/10/2019 - Started working on Store Manager part of app. Looked into different ways of styling the page and which other features of the app should be accessible through this page. 
 
 2/17/2019 - Added forms and styling to add-store, add-server, add-host html files. Working on adding functionality to the buttons and saving the information placed in the forms. 
+
+2/24/2019 - Created defaultFloorplan variable and implemented it on front end and back end. Worked with team on linking defaultFloorplan to store and linking servers to stores. Changed the color of the table numbers to white but someone had already done that somewhere else in the code. Added properties to circle tables such as serverId, capacity, timeseated, etc. 
