@@ -53,3 +53,6 @@ Writing this on the 13th as I forgot to write the log on Sunday. Pulled newest v
 
 **FEBRUARY 17TH**
 Met with team after classes in the Capstone lab to discuss current work and milestones for the beta. Also went over demo for meeting on Wednesday. Non related, suffered a minor motorcycle crash on Saturday the 16th; some bruising and a broken clutch lever. 
+
+**FEBRUARY 24TH**
+It's been crunch time for the beta release. Coordinating with team daily. Worked on implementing a functional button in the floorplan builder that would eliminate the use of two buttons for adding tables and have one that takes shape, name, and capacity as input during table creation. The feature isn't complete but will be come beta release.
