@@ -1,3 +1,6 @@
+## February 24, 2019
+Made connections between stores and floorplans, and also made the connection between stores and servers.
+
 ## February 17, 2019
 Added reservations listings to our dashboard page.  Helped Dalton implement saving the floor plan JSON data to the database.  Also started working on adding our back-end for storing a store in our database.
 
