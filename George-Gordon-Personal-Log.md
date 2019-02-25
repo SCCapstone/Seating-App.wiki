@@ -1,5 +1,5 @@
 ## February 24, 2019
-Made connections between stores and floorplans, and also made the connection between stores and servers.
+Made connections between stores and floor plans, and also made the connection between stores and servers. Worked with Dalton on implementing our dashboard.  Selecting stores now loads the default floor plan and also will load only the servers specific to that store.  Also worked with Dalton on implementing our dashboard canvas, tried to assign canvas listeners to pull selected tables properties.
 
 ## February 17, 2019
 Added reservations listings to our dashboard page.  Helped Dalton implement saving the floor plan JSON data to the database.  Also started working on adding our back-end for storing a store in our database.
