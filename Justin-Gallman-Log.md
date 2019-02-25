@@ -1,3 +1,9 @@
+**February 25, 2019**
+Pushed changes from last night, not complete but will work with team to find problem.
+
+**February 24, 2019**
+Worked on accounts page, made some progress, but still having an issue with links/routing. Will continue to look at.
+
 **February 20, 2019**
 Meeting with Vidal. Working with Brett to help implement crud for accounts settings page.
 
