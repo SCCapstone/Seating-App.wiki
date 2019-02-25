@@ -41,3 +41,5 @@ I did not do any work related to the project over winter break
 2/4/19 - 2/10/19 - Added functionality to import and export JSON data for canvas (added this log section a few days late)
 
 2/11/19 - 2/17/19 -  Implemented the saving and retrieval of floorplan data to and from server with help from Eddie. Additionally created framework for floorplan selection menu.
+
+2/18/19 - 2/24/19 - Worked on implementing fabric event listeners, as well as implementing several smaller QoL changes. Helped Brett with some of his work on adding tables. Additionally worked with Eddie on moving our Canvas component functions into the correct class and setting up emitters to catch changes.
