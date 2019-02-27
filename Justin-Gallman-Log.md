@@ -1,3 +1,6 @@
+**February 27, 2019**
+ACcounts component and auth service work. A few errors in editing email so pushed to personal branch to work on for after beta. 
+
 **February 25, 2019**
 Pushed changes from last night, not complete but will work with team to find problem.
 
