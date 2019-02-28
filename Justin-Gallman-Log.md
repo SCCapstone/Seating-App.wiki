@@ -1,3 +1,6 @@
+**February 28, 2019**
+Sent updates for beta as plan on pushing master to publish on web tonight. 
+
 **February 27, 2019**
 ACcounts component and auth service work. A few errors in editing email so pushed to personal branch to work on for after beta. 
 
