@@ -1,3 +1,6 @@
+## March 3, 2019
+Polished up dashboard connections. Made stores have default floor plans and servers to have a store.  This allowed us to load a store on the dashboard and instantly load the default floor plan along with filtering the servers specific to the store selected.  Worked with Dalton on sub-classing table properties and being able to display them on the dashboard.  Also deployed our current website to AWS elastic beanstalk.
+
 ## February 24, 2019
 Made connections between stores and floor plans, and also made the connection between stores and servers. Worked with Dalton on implementing our dashboard.  Selecting stores now loads the default floor plan and also will load only the servers specific to that store.  Also worked with Dalton on implementing our dashboard canvas, tried to assign canvas listeners to pull selected tables properties.
 
