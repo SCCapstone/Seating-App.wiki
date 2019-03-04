@@ -1,3 +1,6 @@
+**March 3, 2019**
+Nothing since the 28th of February from me.
+
 **February 28, 2019**
 Sent updates for beta as plan on pushing master to publish on web tonight. 
 
