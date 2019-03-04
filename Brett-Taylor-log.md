@@ -56,3 +56,6 @@ Met with team after classes in the Capstone lab to discuss current work and mile
 
 **FEBRUARY 24TH**
 It's been crunch time for the beta release. Coordinating with team daily. Worked on implementing a functional button in the floorplan builder that would eliminate the use of two buttons for adding tables and have one that takes shape, name, and capacity as input during table creation. The feature isn't complete but will be come beta release.
+
+**MARCH 3RD**
+I started the development of a seating form for input at tables and cleared a component error in accounts. Made it so that whenever a user loads a store in the dashboard, the expansion panel for store would close and set the table expansion panel to open. Communicated a lot this week with the team. The Beta release milestone is due tonight but Eddie was travelling this weekend so we deployed the Beta on Friday. Looking forward, I need to write more code that adds functionality to the app as well as write new tests for the new code. 
