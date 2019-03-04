@@ -43,3 +43,5 @@ I did not do any work related to the project over winter break
 2/11/19 - 2/17/19 -  Implemented the saving and retrieval of floorplan data to and from server with help from Eddie. Additionally created framework for floorplan selection menu.
 
 2/18/19 - 2/24/19 - Worked on implementing fabric event listeners, as well as implementing several smaller QoL changes. Helped Brett with some of his work on adding tables. Additionally worked with Eddie on moving our Canvas component functions into the correct class and setting up emitters to catch changes.
+
+2/25/19 - 3/3/19 - Moved canvas object into service file for easier manipulation. Implemented the ability to change table properties (for now only number of guests seated) and save changes to server. Spent time with Brett & Davis helping them with their assignments. Bugtested project for beta release, and created an account with dummy data that TAs would be able to use.
