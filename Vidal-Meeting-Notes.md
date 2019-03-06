@@ -1,3 +1,9 @@
+### Mar 6, 2019
+
+TODO
+- determine RC1 Issues: new functions. Focus on an app that is easy to use while standing up
+- @mention me when done
+
 ### Feb 20, 2019
 
 Demo:
