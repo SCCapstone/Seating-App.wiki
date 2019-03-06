@@ -4,7 +4,9 @@ TODO
 - determine RC1 Issues: new functions. Focus on an app that is easy to use while standing up
 - @mention me when done, then I will check and approve.
 
-FOr next meeting:
+Good progress 👍 
+
+For next meeting:
 - demo
 
 ### Feb 20, 2019
