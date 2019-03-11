@@ -45,3 +45,5 @@ I did not do any work related to the project over winter break
 2/18/19 - 2/24/19 - Worked on implementing fabric event listeners, as well as implementing several smaller QoL changes. Helped Brett with some of his work on adding tables. Additionally worked with Eddie on moving our Canvas component functions into the correct class and setting up emitters to catch changes.
 
 2/25/19 - 3/3/19 - Moved canvas object into service file for easier manipulation. Implemented the ability to change table properties (for now only number of guests seated) and save changes to server. Spent time with Brett & Davis helping them with their assignments. Bugtested project for beta release, and created an account with dummy data that TAs would be able to use.
+
+3/4/19 - 3/10/19 - Slow week after submitting beta. cleaned up canvas implementation by removing extra variables, and making canvas class variables private. Additionally added ability to add notes to table. Added comments to several files.
