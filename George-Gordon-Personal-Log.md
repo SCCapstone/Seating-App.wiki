@@ -1,3 +1,6 @@
+## March 11, 2019
+Very bust between trip, work and school.  Did not do much except check and discuss issues for next milestone.
+
 ## March 3, 2019
 Polished up dashboard connections. Made stores have default floor plans and servers to have a store.  This allowed us to load a store on the dashboard and instantly load the default floor plan along with filtering the servers specific to the store selected.  Worked with Dalton on sub-classing table properties and being able to display them on the dashboard.  Also deployed our current website to AWS elastic beanstalk.
 
