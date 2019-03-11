@@ -39,3 +39,5 @@
 2/24/2019 - Created defaultFloorplan variable and implemented it on front end and back end. Worked with team on linking defaultFloorplan to store and linking servers to stores. Changed the color of the table numbers to white but someone had already done that somewhere else in the code. Added properties to circle tables such as serverId, capacity, timeseated, etc. 
 
 3/3/2019 - Worked with team to get the beta ready by Thursday. Fixed edit store component so it only shows floorplans the user created instead off all floorplans in the database. Added clear table button to side-table expansion pannel that sets the number of guests seated back to 0 and calls the dashUpdateTable function. 
+
+3/10/2019 - Nothing
