@@ -1,5 +1,7 @@
 **Spring Semester**
-3/4/19 - 3/10/19 - Slow week after submitting beta. cleaned up canvas implementation by removing extra variables, and making canvas class variables private. Additionally added ability to add notes to table. Added comments to several files.
+
+##3/4/19 - 3/10/19
+Slow week after submitting beta. cleaned up canvas implementation by removing extra variables, and making canvas class variables private. Additionally added ability to add notes to table. Added comments to several files.
 
 2/25/19 - 3/3/19 - Moved canvas object into service file for easier manipulation. Implemented the ability to change table properties (for now only number of guests seated) and save changes to server. Spent time with Brett & Davis helping them with their assignments. Bugtested project for beta release, and created an account with dummy data that TAs would be able to use.
 
@@ -14,7 +16,6 @@
 1/21/19 - 1/27/19 - Met with group to discuss plan for semester
 
 1/14/19 - 1/20/19 - Nothing
-
 
 **Fall Semester**
 
