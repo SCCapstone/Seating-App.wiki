@@ -1,5 +1,3 @@
-**Spring Semester**
-
 ## 3/4/19 - 3/10/19
 Slow week after submitting beta. cleaned up canvas implementation by removing extra variables, and making canvas class variables private. Additionally added ability to add notes to table. Added comments to several files.
 
@@ -24,7 +22,7 @@ Met with group to discuss plan for semester
 ## 1/14/19 - 1/20/19
 Nothing
 
-**Fall Semester**
+# End of Fall Semester
 
 ## 11/26/18 - 12/2/18
 Added some content to the manager page, and merged the ggordon branch into master. Additionally resolved an issue with package.json and package-lock.json files
