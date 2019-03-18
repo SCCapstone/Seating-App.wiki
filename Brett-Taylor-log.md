@@ -59,3 +59,9 @@ It's been crunch time for the beta release. Coordinating with team daily. Worked
 
 **MARCH 3RD**
 I started the development of a seating form for input at tables and cleared a component error in accounts. Made it so that whenever a user loads a store in the dashboard, the expansion panel for store would close and set the table expansion panel to open. Communicated a lot this week with the team. The Beta release milestone is due tonight but Eddie was travelling this weekend so we deployed the Beta on Friday. Looking forward, I need to write more code that adds functionality to the app as well as write new tests for the new code. 
+
+**MARCH 10th**
+Forgot to write a log this week as I was traveling for Spring Break
+
+**MARCH 17th**
+Writing on the morning of the 18th. Fixed a bug that the TA had found and put in the issues. Closed the issue after pushing the fix. Assigned myself to another issue regarding the implementation of multiple floorplans per store.
