@@ -1,3 +1,6 @@
+## March 17, 2019
+Nothing.
+
 ## March 11, 2019
 Very bust between trip, work and school.  Did not do much except check and discuss issues for next milestone.
 
