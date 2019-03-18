@@ -1,3 +1,19 @@
+### Mar 18, 2019
+RC1 Issues approved:
+
+[#74 Remove pagination from lists that don't need it](../issues/74)  
+[#72 Clean up dashboard service/components](../issues/72)  
+[#71 Implement reservations into tables](../issues/71)  
+[#69 Persistent store](../issues/69)  
+[#68 Implement multiple floorplans per store](../issues/68)  
+[#67 Add the rest of table properties](../issues/67)  
+[#65 Get a favicon](../issues/65)  
+[#62 Refining Table Functionality in Manager](../issues/62)  
+[#59 Implement Better Error & Success Handling](../issues/59)  
+[#57 Implement Account Settings Page](../issues/57)  
+[#56 User CRUD Operations](../issues/56)  
+
+
 ### Mar 6, 2019
 
 TODO
