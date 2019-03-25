@@ -1,3 +1,11 @@
+## 3/18/19 - 3/24/19
+Worked on bug fixing and removing unneeded code, helped groupmates who were having issues.
+
+## 3/11/19 - 3/17/19
+(Forgot to do log)
+
+Added data to servers and tables objects
+
 ## 3/4/19 - 3/10/19
 Slow week after submitting beta. cleaned up canvas implementation by removing extra variables, and making canvas class variables private. Additionally added ability to add notes to table. Added comments to several files.
 
