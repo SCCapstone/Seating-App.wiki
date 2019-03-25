@@ -65,3 +65,6 @@ Forgot to write a log this week as I was traveling for Spring Break
 
 **MARCH 17th**
 Writing on the morning of the 18th. Fixed a bug that the TA had found and put in the issues. Closed the issue after pushing the fix. Assigned myself to another issue regarding the implementation of multiple floorplans per store.
+
+**MARCH 24th**
+Still working on the issues I'm assigned to. Communicated with the team about deadlines and we're closing in. Regarding the multiple floorplans per store issue, I think I will take Dalton's 2nd suggestion in his comment on the issue and give every floorplan a store ID value (and get rid of the floorplan ID value for stores). 
