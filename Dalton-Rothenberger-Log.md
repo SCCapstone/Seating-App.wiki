@@ -30,7 +30,7 @@ Met with group to discuss plan for semester
 ## 1/14/19 - 1/20/19
 Nothing
 
-# End of Fall Semester
+# Start of Spring Semester
 
 ## 11/26/18 - 12/2/18
 Added some content to the manager page, and merged the ggordon branch into master. Additionally resolved an issue with package.json and package-lock.json files
