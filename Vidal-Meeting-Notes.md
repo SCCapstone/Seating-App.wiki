@@ -1,3 +1,12 @@
+### Mar 27, 2019
+- George Gordon [@sixtheddie](https://github.com/sixtheddie)
+
+Demo
+- can view table status, color-coded to server
+
+Progress has been made 👍 
+
+
 ### Mar 18, 2019
 RC1 Issues approved:
 
