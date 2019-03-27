@@ -1,3 +1,12 @@
+**March 26, 2019**
+Filling in skeleton code from last week and working out some issues. Still having problem with edit profile in weird way. Will work to troubleshoot this week. 
+
+**March 20, 2019**
+Skeleton code for issues with the account needed to fix and comments added.
+
+**March 6, 2019**
+Meeting with Vidal. No code done, talking with team for next steps. 
+
 **March 3, 2019**
 Nothing since the 28th of February from me.
 
