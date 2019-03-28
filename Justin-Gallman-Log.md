@@ -1,3 +1,6 @@
+**March 27, 2019**
+Meeting with Vidal with demo. Afterwards, meeting with team to go over what needs to be completed by next week. 
+
 **March 26, 2019**
 Filling in skeleton code from last week and working out some issues. Still having problem with edit profile in weird way. Will work to troubleshoot this week. 
 
@@ -14,7 +17,7 @@ Nothing since the 28th of February from me.
 Sent updates for beta as plan on pushing master to publish on web tonight. 
 
 **February 27, 2019**
-ACcounts component and auth service work. A few errors in editing email so pushed to personal branch to work on for after beta. 
+Accounts component and auth service work. A few errors in editing email so pushed to personal branch to work on for after beta. 
 
 **February 25, 2019**
 Pushed changes from last night, not complete but will work with team to find problem.
