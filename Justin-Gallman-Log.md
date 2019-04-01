@@ -1,3 +1,6 @@
+**April 1, 2019**
+More CRUD work on account. Able to display users email, working on being able to change the email and possibly delete the user's account. 
+
 **March 27, 2019**
 Meeting with Vidal with demo. Afterwards, meeting with team to go over what needs to be completed by next week. 
 
