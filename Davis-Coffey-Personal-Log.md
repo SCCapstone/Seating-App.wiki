@@ -45,3 +45,5 @@
 3/17/2019 - Working on implementing functionality to add reservations directly to tables. Looking into angular's drag and drop features.
 
 3/24/2019 - Added stores to reservations. Did this by adding a mat-select drop down on the create reservations page. This drop down fetches all of the stores made by that user and then adds it to the form and sets the selected store and the selected store Id. Also laid some ground work for implementing reservations into tables.
+
+3/31/2019 - Fixed the problem with selecting stores in the create store and edit store page. Worked more on trying to get a drop down list of reservations in the seat table modal. This is the biggest step in adding reservations to tables. 
