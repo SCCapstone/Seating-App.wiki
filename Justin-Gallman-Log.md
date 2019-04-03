@@ -1,3 +1,6 @@
+**April 2, 2019**
+Accounts now able to change user email address. Still need page to reload after change but will implement tomorrow. 
+
 **April 1, 2019**
 More CRUD work on account. Able to display users email, working on being able to change the email and possibly delete the user's account. 
 
