@@ -1,3 +1,6 @@
+**April 3, 2019**
+Finished Accounts page CRUD and closed issue. Also talked with team about what features we want to try to implement before the RC1 feature freeze. 
+
 **April 2, 2019**
 Accounts now able to change user email address. Still need page to reload after change but will implement tomorrow. 
 
