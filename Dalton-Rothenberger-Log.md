@@ -1,3 +1,6 @@
+## 4/1/19 - 4/7/19
+Worked on last minute features/enhancements for project. Helped groupmates on Sunday where possible.
+
 ## 3/25/19 - 3/31/19
 Helped Davis & Brett with their assigned issues. Implemented viewing set color of servers with assistance from Eddie. Waiting for Davis/Brett to finish their features so I can do some refinement.
 
