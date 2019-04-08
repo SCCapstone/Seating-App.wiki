@@ -47,3 +47,5 @@
 3/24/2019 - Added stores to reservations. Did this by adding a mat-select drop down on the create reservations page. This drop down fetches all of the stores made by that user and then adds it to the form and sets the selected store and the selected store Id. Also laid some ground work for implementing reservations into tables.
 
 3/31/2019 - Fixed the problem with selecting stores in the create store and edit store page. Worked more on trying to get a drop down list of reservations in the seat table modal. This is the biggest step in adding reservations to tables. 
+
+4/7/2019 - Added reservation drop down list to the seat table modal and made it so that only the reservations that belong to the selected store showed up. After this I successfully implemented adding reservations to tables, so when a reservation is selected, the guests seated and notes fields automatically populate with the correct information.I did bug fixes for the seat table modal. Now the user must enter a number greater than 0 in the guests seated field and a server must be selected or it will throw an error. I created a drop down in the reservations page to sort reservations by store.   
