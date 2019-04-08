@@ -1,3 +1,6 @@
+## April 7, 2019
+Made our store’s persistent within a session, also allowing ‘active stores’ to change data displayed both in the dashboard and in the Manager page. Helped group mates with their work. Deployed website onto AWS for RC1.
+
 ## March 31, 2019
 Fixed the reloading of our data objects to occur after edits and saves.  The page no longer has to be reloaded to see changes made to our data.  Helped Justin trying to implement our accounts setting page. Used our session tokens to take current user ID to find and show their email.  Fixed some smaller cosmetic items and waiting on teammates to finish some features to do some testing.
 
