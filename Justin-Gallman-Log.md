@@ -1,3 +1,9 @@
+**April 7, 2019**
+Finished some error and success handling for RC1 as well as added comments to code. Yalked with team about what bugs are present to work on for Quality assurance and the full release. Sent final pushes for RC1 deployment. 
+
+**April 6, 2019**
+Worked on a change for accounts UI to color match the flow for the other pages.
+
 **April 3, 2019**
 Finished Accounts page CRUD and closed issue. Also talked with team about what features we want to try to implement before the RC1 feature freeze. 
 
