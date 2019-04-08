@@ -71,3 +71,6 @@ Still working on the issues I'm assigned to. Communicated with the team about de
 
 **MARCH 31ST**
 Continued working on multiple floorplan issue. Pushed code that pulls an array of the stores so that floorplans can be assigned a store ID. Communicated with team and met with Dr. Vidal who said we were making good progress. 
+
+**APRIL 7TH**
+Prepared for RC1 and communicated with team about the issues that needed to be completed for this milestone. I started the week with a framework for letting a store have multiple floorplans assigned to its store ID. Then I edited the default floorplan selector to show its correctly assigned store ID in a dropdown. I removed the floorplan selector from the dashboard after meeting with teammates and determining it would be best in the manager page. I pushed some code to make the floorplan creator and editor modal to fit on the user's screen. Added the text to the help page for the release. Deleted an unused button. Will continue to work with team as we finish out the semester. 
