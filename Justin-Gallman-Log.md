@@ -1,3 +1,6 @@
+**April 10, 2019**
+Meeting with Vidal, showed demo and known bugs. 
+
 **April 8, 2019**
 Tested for bugs on the other team's project(490Euclidian) and created some issues for them. Also self assigned issues that Vidal created for out team from the RC1 milestone to fix.
 
