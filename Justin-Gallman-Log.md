@@ -1,3 +1,6 @@
+**April 11, 2019**
+Worked on issues. Closed issues #99, #103, and #104 which were bugs and an enhancement found from Vidal and TA for the QA milestone after RC1. 
+
 **April 10, 2019**
 Meeting with Vidal, showed demo and known bugs. 
 
