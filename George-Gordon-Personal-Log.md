@@ -1,3 +1,6 @@
+## April 14, 2019
+Did not do much this week, group has been amazing at clearing our bugs and getting their commits up.
+
 ## April 7, 2019
 Made our store’s persistent within a session, also allowing ‘active stores’ to change data displayed both in the dashboard and in the Manager page. Helped group mates with their work. Deployed website onto AWS for RC1.
 
