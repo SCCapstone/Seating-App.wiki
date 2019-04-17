@@ -1,3 +1,6 @@
+**April 16, 2019**
+Worked with Brett to try and tackle issue #90 but will have to keep working on it. 
+
 **April 11, 2019**
 Worked on issues. Closed issues #99, #103, and #104 which were bugs and an enhancement found from Vidal and TA for the QA milestone after RC1. 
 
