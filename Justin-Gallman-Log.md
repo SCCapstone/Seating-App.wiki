@@ -1,3 +1,6 @@
+**April 19, 2019**
+Worked on some bug fixes also cleared issue #111. Searched for other bugs, but could not find any. 
+
 **April 16, 2019**
 Worked with Brett to try and tackle issue #90 but will have to keep working on it. 
 
