@@ -1,3 +1,6 @@
+## April 21, 2019
+Worked on bug issues with group.  Did not do much code wise as I'm still trying to let group mates catch up code wise.
+
 ## April 14, 2019
 Did not do much this week, group has been amazing at clearing our bugs and getting their commits up.
 
