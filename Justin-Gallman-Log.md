@@ -1,3 +1,6 @@
+**April 21, 2019**
+Worked on clearing issues from QA other team and ones TA's found. Finished testing the other team and let them know we were done testing. Cleared various bugs related to reservations, will continue to work on them through the next couple of days. Talked with team on what to put in video. 
+
 **April 19, 2019**
 Worked on some bug fixes also cleared issue #111. Searched for other bugs, but could not find any. 
 
