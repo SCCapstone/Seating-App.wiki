@@ -1,3 +1,9 @@
+## 4/15/19 - 4/21/19
+Worked on cleaning up code, improving efficiency, and handling floorplan errors better.
+
+## 4/8/19 - 4/14/19
+Waited for feedback from TAs/testing group. Made a few minor improvements to code.
+
 ## 4/1/19 - 4/7/19
 Worked on last minute features/enhancements for project. Helped groupmates on Sunday where possible.
 
