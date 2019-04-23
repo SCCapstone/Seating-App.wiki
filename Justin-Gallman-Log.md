@@ -1,3 +1,6 @@
+**April 22, 2019**
+Talked with team to go over working on the video for the next milestone. Also looked at issues to clarify a few things for some of the issues and questions from the TA.
+
 **April 21, 2019**
 Worked on clearing issues from QA other team and ones TA's found. Finished testing the other team and let them know we were done testing. Cleared various bugs related to reservations, will continue to work on them through the next couple of days. Talked with team on what to put in video. 
 
