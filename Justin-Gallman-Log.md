@@ -1,3 +1,6 @@
+**April 24, 2019**
+Meeting with Vidal. Talked with team about how we feel going into the last week.
+
 **April 23, 2019**
 Talked with team about the video placement and other logistics. Looking pretty good for the final release this weekend!
 
