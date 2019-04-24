@@ -1,3 +1,6 @@
+**April 23, 2019**
+Talked with team about the video placement and other logistics. Looking pretty good for the final release this weekend!
+
 **April 22, 2019**
 Talked with team to go over working on the video for the next milestone. Also looked at issues to clarify a few things for some of the issues and questions from the TA.
 
