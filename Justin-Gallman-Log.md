@@ -1,3 +1,6 @@
+**April 28, 2019**
+Meeting with team to go over the unit tests for tomorrow and the presentation for Tuesday. Created out presentation powerpoint and worked to fix the different tests.
+
 **April 24, 2019**
 Meeting with Vidal. Talked with team about how we feel going into the last week.
 
