@@ -74,3 +74,13 @@ Continued working on multiple floorplan issue. Pushed code that pulls an array o
 
 **APRIL 7TH**
 Prepared for RC1 and communicated with team about the issues that needed to be completed for this milestone. I started the week with a framework for letting a store have multiple floorplans assigned to its store ID. Then I edited the default floorplan selector to show its correctly assigned store ID in a dropdown. I removed the floorplan selector from the dashboard after meeting with teammates and determining it would be best in the manager page. I pushed some code to make the floorplan creator and editor modal to fit on the user's screen. Added the text to the help page for the release. Deleted an unused button. Will continue to work with team as we finish out the semester. 
+
+**APRIL 14TH**
+-written on April 27th because I completely forgot in the craziness that has been the rest of my classes and work-
+ During this week, I pushed a couple of commits. One that deleted the store id from the reservation list, thus closing issue #98. And another that made it easier for the user to understand the use of the radial button for default floorplans and I added a cancel button to both the edit and add floorplan modals. This closed issues #96 and #97. I also communicated with my team like every week.
+
+
+**APRIL 21ST**
+This week I worked on issue #90 which showed that the drop down box for servers when seating tables would not autofill with the server that was previously working the table. What I committed made it so the servers dropdown does autofill. But it would remove the autofill upon refresh. Dalton knew how to fix the refresh problem and he let me know he would finish it. Communicated with team about the issues we assigned the other team for the QA milestone. Assigned issues from the team that was assigned to us for the QA milestone. 
+
+**APRIL 28TH**
