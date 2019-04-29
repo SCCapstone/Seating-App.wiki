@@ -53,3 +53,5 @@
 4/14/2019 - Made it so the the selected store automatically appears in the form when creating a reservation. Also made it so that when a store is deleted, all of its associated floorplans and servers are removed too.
 
 4/21/2019 - Changed the handling of reservations so when one is created, its set to "New". Then when one is seated, status is changed to "Seated". The status is now clearly displayed in the reservation list. Then when a table with a reservation attached is cleared, that reservation is deleted. The reservations on the side of the dashboard only show those with a status of "New". I also made changes to the manager page so that the selected floorplan populates in the field when adding/editing a floorplan and adding a server. 
+
+4/28/2019 - Sorted reservations by time on the reservations page, side resos, and the reservations drop down in the seat table component. Worked with Brett on the video and voiced it. Met with team to work on and practice the presentation. 
