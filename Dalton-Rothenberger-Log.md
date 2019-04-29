@@ -1,3 +1,6 @@
+## 4/22/19 - 4/28/19
+Made final edits for project. Met with groupmates to prepare a presentation for the demo.
+
 ## 4/15/19 - 4/21/19
 Worked on cleaning up code, improving efficiency, and handling floorplan errors better.
 
