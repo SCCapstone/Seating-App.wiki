@@ -1,3 +1,6 @@
+**April 29, 2019**
+Formatted the account component file to look cleaner. Created fake user data for the presentation tomorrow to be used as per the deliverables for the release and presentation. Put finishing touches on the project and closed out any outstanding issues. Created final issue for Vidal to look at final 1.0 release. 
+
 **April 28, 2019**
 Meeting with team to go over the unit tests for tomorrow and the presentation for Tuesday. Created out presentation powerpoint and worked to fix the different tests. Went through code and added some comments and removed some unneeded line gaps
 
