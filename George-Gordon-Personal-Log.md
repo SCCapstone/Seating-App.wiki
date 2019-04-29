@@ -1,3 +1,6 @@
+## April 28, 2019
+Cleared bugs, meet with group to prepare for group presentations.
+
 ## April 21, 2019
 Worked on bug issues with group.  Did not do much code wise as I'm still trying to let group mates catch up code wise.
 
