@@ -1,3 +1,8 @@
+## 4/29/19 - 4/30/19
+Lots of panicking, last minute bugfixing. Met with groupmates day of presentation one more time to practice presentation. Gave our presentation.
+
+Celebrated finishing capstone!
+
 ## 4/22/19 - 4/28/19
 Made final edits for project. Met with groupmates to prepare a presentation for the demo.
 
