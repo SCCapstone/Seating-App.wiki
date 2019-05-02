@@ -85,3 +85,6 @@ This week I worked on issue #90 which showed that the drop down box for servers 
 
 **APRIL 28TH**
 Fixed the reservation drop down in seat table and created the video for the video milestone. I wrote the script, performed the demo seen, and edited and pushed the video to the code. Davis helped the entire time and we used his voice for the video. Fixed the floorplan dropdown on the edit store, closing issue #102. Added a second unit test that will require fixing. Will handle it tomorrow before everything is due.
+
+**MAY 2ND**
+Gave the final presentation and submitted peer reviews, the course evaluation, and a few project presentation reviews. Excited to be finished!
